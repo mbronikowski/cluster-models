@@ -6,13 +6,16 @@ status: confirmed
 cluster: abell-370
 ra: "02:39:52.08"
 dec: "-01:35:50.5"
+refs: [arXiv:2611.33142]
 links:
   - label: JWST DD 12503 (spectroscopy)
     url: https://www.stsci.edu/jwst-program-info/program/?program=12503
 notes: |-
-  Triply-imaged supernova behind Abell 370. Archival HST and JWST imaging covers its
-  light curve from 1 to 500 observer-frame days after explosion (2024); the brightest
-  image is magnified about 20 times. A DD spectrum was requested for its redshift and type,
-  which the H0 measurement needs. Not the same object as the
-  [archival supernova](transient:abell-370-archival-sn) of Chen et al. (2022). No paper
-  yet; details from the public DD proposal. Position: the brightest image.
+  Triply-imaged supernova behind Abell 370. The VENUS strong-lensing census ([Allingham et
+  al. 2026b](ref:arXiv:2611.33142)) describes it as lensed by a cluster member galaxy
+  rather than by the cluster as a whole; the analysis is in preparation (Pierel et al.).
+  Archival HST and JWST imaging covers its light curve from 1 to 500 observer-frame days
+  after explosion (2024); the brightest image is magnified about 20 times. A DD spectrum was requested for its
+  redshift and type, which the H0 measurement needs. Not the same object as the
+  [archival supernova](transient:abell-370-archival-sn) of Chen et al. (2022) or [SN
+  Hydra](transient:sn-hydra). Position: the brightest image, from the public DD proposal.

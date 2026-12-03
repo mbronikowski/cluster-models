@@ -1,0 +1,15 @@
+# Lensed transient / variable source. Field reference: docs/data-format.md
+
+name: SN Hydra
+class: supernova
+status: confirmed
+cluster: abell-370
+refs: [arXiv:2611.33142]
+notes: |-
+  Supernova multiply imaged by the cluster itself, unlike [SN Typhon](transient:sn-typhon)
+  in the same field, whose images come from a cluster member galaxy. Known so far only
+  from a mention in the VENUS strong-lensing census ([Allingham et al.
+  2026b](ref:arXiv:2611.33142)); the analysis is in preparation (Larison et al.). The
+  census credits the JWST monitoring of the Dragon arc (GO 7345 and 12583) in its Abell 370
+  section, but elsewhere lists the supernova among those revealed by VENUS. No position,
+  redshift, image count or time delay is published yet.
