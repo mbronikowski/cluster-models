@@ -120,7 +120,7 @@
           <td class="col-z num">{{ c.z }}</td>
           <td class="col-models"><span class="num">{{ c.n_models }}</span>{% if c.has_jwst %} <span class="tag tag-jwst" title="At least one JWST-based model">JWST</span>{% endif %}</td>
           <td class="col-programs">{% for p in c.programs %}{{ program_badge(p, '') }}{% endfor %}</td>
-          <td class="col-trans">{% for t in c.transients %}<a class="tag tag-{{ t['class'] }}{% if t.images == 'single' %} tag-single{% endif %}" href="transients/{{ t.slug }}.html" title="{{ t.name }}{% if t.images == 'single' %} (single image, magnified){% endif %}{% if t.status == 'candidate' %} (candidate){% endif %}">{{ 'SN' if t['class'] == 'supernova' else ('AGN' if t['class'] == 'agn' else t['class']) }}{% if t.status == 'candidate' %}?{% endif %}</a>{% endfor %}</td>
+          <td class="col-trans">{% for t in c.transients %}<a class="tag tag-{{ t['class'] }}{% if t.images == 'single' %} tag-single{% endif %}" href="transients/{{ t.slug }}.html" title="{{ t.name }}{% if t.images == 'single' %} (single image, magnified){% endif %}{% if t.status == 'candidate' and 'candidate' not in t.name | lower %} (candidate){% endif %}">{{ 'SN' if t['class'] == 'supernova' else ('AGN' if t['class'] == 'agn' else t['class']) }}{% if t.status == 'candidate' %}?{% endif %}</a>{% endfor %}</td>
         </tr>
       {% endfor %}
       </tbody>
