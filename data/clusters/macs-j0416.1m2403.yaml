@@ -61,13 +61,12 @@ models:
     data: [JWST, HST]
     software: WSLAP+
     availability: unknown
-    tags: [free-form]
   - title: Diego et al. (2024a)
     refs: [2024A&A...681A.124D]
     data: [HST, MUSE]
     software: WSLAP+
     availability: unknown
-    tags: [free-form, weak-lensing]
+    tags: [weak-lensing]
   - title: Bergamini et al. (2023b)
     refs: [2023A&A...674A..79B]
     data: [MUSE]
@@ -95,7 +94,6 @@ models:
         url: https://www.fe.infn.it/astro/lensing/M0416_Bergamini20/
       - label: 'See also: Ferrara lens-model page'
         url: https://www.fe.infn.it/astro/lensing/
-    note: Superseded by [Bergamini et al. (2023b)](#bergamini-et-al-2023b).
   - title: Richard et al. (2021)
     program: muse-lensing
     refs: [2021A&A...646A..83R]
@@ -171,7 +169,7 @@ models:
     data: [HST]
     software: SWUnited
     availability: unknown
-    tags: [free-form, weak-lensing]
+    tags: [weak-lensing]
   - title: 'CLASH: Zitrin et al. (2015)'
     program: clash
     refs: [2015ApJ...801...44Z]
@@ -196,7 +194,6 @@ models:
     data: [HST]
     software: WSLAP+
     availability: unknown
-    tags: [free-form]
   - title: Richard et al. (2014)
     refs: [2014MNRAS.444..268R]
     data: [HST]

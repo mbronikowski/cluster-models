@@ -24,5 +24,4 @@ models:
     data: [HST, Keck]
     software: Lenstool
     availability: unknown
-    tags: [parametric]
     note: Leaves out a second mass component that the lensing data do not yet constrain.

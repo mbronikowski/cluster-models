@@ -16,7 +16,6 @@ models:
     data: [HST, Keck]
     software: Lenstool
     availability: unknown
-    tags: [parametric]
   - title: Hoag et al. (2015)
     refs: [2015ApJ...813...37H]
     availability: unknown

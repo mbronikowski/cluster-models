@@ -14,7 +14,6 @@ models:
     data: [HST]
     software: Lenstool
     availability: unknown
-    tags: [parametric]
     note: |-
       Bimodal parametric model constrained by a double arc, confirming that the cluster
       consists of two gravitationally bound structures.

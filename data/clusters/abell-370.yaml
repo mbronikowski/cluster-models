@@ -75,7 +75,6 @@ models:
     refs: [2021MNRAS.506.6144G]
     software: GRALE
     availability: on-request
-    tags: [free-form]
   - title: Richard et al. (2021)
     program: muse-lensing
     refs: [2021A&A...646A..83R]
@@ -100,7 +99,6 @@ models:
     data: [HST]
     software: WSLAP+
     availability: unknown
-    tags: [free-form]
   - title: Kawamata et al. (2018)
     refs: [2018ApJ...855....4K]
     data: [HST]
@@ -115,7 +113,7 @@ models:
     data: [HST, MUSE]
     software: SWUnited
     availability: public
-    tags: [free-form, weak-lensing]
+    tags: [weak-lensing]
     links:
       - label: Model download (MAST, Bradac team)
         url: https://archive.stsci.edu/pub/hlsp/frontier/abell370/models/bradac/

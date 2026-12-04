@@ -42,4 +42,4 @@ models:
     data: [HST, Keck]
     software: SWUnited
     availability: unknown
-    tags: [free-form, weak-lensing]
+    tags: [weak-lensing]

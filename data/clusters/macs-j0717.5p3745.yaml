@@ -79,7 +79,6 @@ models:
     data: [HST]
     software: WSLAP+
     availability: unknown
-    tags: [free-form]
   - title: Richard et al. (2014)
     refs: [2014MNRAS.444..268R]
     data: [HST]

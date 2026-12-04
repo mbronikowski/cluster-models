@@ -11,7 +11,6 @@ models:
     data: [HST, Keck]
     software: Lenstool
     availability: unknown
-    tags: [parametric]
 
 notes: |-
   Position: optical cluster centre from [Buddendiek et al. (2015)](ref:2015MNRAS.450.4248B);

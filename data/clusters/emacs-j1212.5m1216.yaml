@@ -11,7 +11,6 @@ models:
     data: [HST, Keck]
     software: Lenstool
     availability: unknown
-    tags: [parametric]
 
 notes: |-
   Position: from the eMACS catalogue name only, accurate to about 1'.

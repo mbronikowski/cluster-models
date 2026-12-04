@@ -12,7 +12,7 @@ import jsonschema
 from . import ROOT
 from .catalogues import identify, position_excess, search_key
 from .coords import parse_dec, parse_ra
-from .data import Database, strip_private
+from .data import METHOD_TAGS, Database, method_of_software, strip_private
 from .text import anchor_id, prose_problems, slugify, strict_ascii_problems
 
 MD_LINK = re.compile(r"\[([^\]]*)\]\(([^)\s]+)\)")
@@ -115,6 +115,7 @@ def _check_links_in_text(where, text, db, report, anchors=None, field_name="note
 
 def _vocab(db, name):
     return set((db.vocabulary or {}).get(name, {}) or {})
+
 
 
 # --- main entry point --------------------------------------------------------------------
@@ -262,6 +263,15 @@ def validate(db: Database) -> Report:
                     report.error(where, f"tag {t!r} not in data/vocabulary.yaml")
             if m.get("software") and m["software"] not in _vocab(db, "software"):
                 report.error(where, f"software {m['software']!r} not in data/vocabulary.yaml")
+            implied = method_of_software(db, m.get("software"))
+            given = [t for t in m.get("tags", []) if t in METHOD_TAGS]
+            if implied and given:
+                report.error(where, f"method tag {given[0]!r} given, but software {m['software']!r} "
+                                    f"already implies {implied!r}; remove the tag")
+            elif len(given) > 1 and "multiple-models" not in m.get("tags", []):
+                report.error(where, f"more than one method tag: {', '.join(given)}")
+            if m.get("superseded_by") and re.search(r"(?i)\bsuperseded by\b", m.get("note", "")):
+                report.warn(where, "note repeats superseded_by; the page already says which model replaces it")
             av = m.get("availability", "unknown")
             if av not in _vocab(db, "availability"):
                 report.error(where, f"availability {av!r} not in data/vocabulary.yaml")
