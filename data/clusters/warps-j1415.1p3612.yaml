@@ -16,4 +16,5 @@ models:
     refs: [2009ApJ...707L..12H]
     data: [HST, ground]
     availability: unknown
+    tags: [kinematics]
     note: The paper reports a multiply imaged galaxy at z = 3.9 behind the cluster.

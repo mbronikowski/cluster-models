@@ -37,7 +37,7 @@ models:
     refs: [2026MNRAS.550ag829B]
     data: [HST, MUSE]
     availability: unknown
-    tags: [multiple-models]
+    tags: [x-ray, kinematics, multiple-models]
   - title: Furtak et al. (2026)
     refs: [arXiv:2604.18696]
     data: [JWST, HST, MUSE]
@@ -56,6 +56,7 @@ models:
     data: [HST, MUSE]
     software: Lenstool
     availability: public
+    tags: [x-ray, kinematics]
     links:
       - label: Model files (GitHub)
         url: https://github.com/njzifjoiez/AS1063-model-Beauchesne-2023
@@ -67,6 +68,7 @@ models:
     data: [HST, MUSE]
     software: Lenstool
     availability: unknown
+    tags: [x-ray, kinematics]
     note: Revisits the [Bergamini et al. (2019)](#bergamini-et-al-2019) model.
   - title: MUSE data release
     program: muse-lensing
@@ -74,6 +76,7 @@ models:
     data: [HST, MUSE]
     software: Lenstool
     availability: public
+    tags: [x-ray, kinematics]
     links:
       - label: Mass model
         url: https://cral-perso.univ-lyon1.fr/labo/perso/johan.richard/MUSE_data_release/models/AS1063/
@@ -87,6 +90,7 @@ models:
     data: [HST, MUSE, ground]
     software: Lenstool
     availability: public
+    tags: [x-ray, kinematics]
     links:
       - label: Model download
         url: https://www.fe.infn.it/astro/lensing/RXJ2248_Bergamini19/
@@ -97,6 +101,7 @@ models:
     data: [HST, MUSE, ground]
     software: Lenstool
     availability: public
+    tags: [x-ray]
     links:
       - label: Model download
         url: https://www.fe.infn.it/astro/lensing/RXJ2248_Bonamigo18/

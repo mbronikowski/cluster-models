@@ -13,6 +13,7 @@ models:
     data: [HST]
     software: Lenstool
     availability: public
+    tags: [kinematics]
     links:
       - label: Lens models (MAST SGAS page)
         url: https://archive.stsci.edu/hlsp/sgas

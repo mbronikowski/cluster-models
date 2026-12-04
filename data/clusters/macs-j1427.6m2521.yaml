@@ -14,6 +14,7 @@ models:
     data: [HST, MUSE]
     software: Lenstool
     availability: on-request
+    tags: [kinematics]
     note: |-
       First strong-lensing model of the cluster. Strong-lensing model built around the
       cluster's radial arc(s), combined with the

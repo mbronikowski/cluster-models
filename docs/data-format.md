@@ -125,9 +125,11 @@ rejects a method tag that repeats or contradicts the code. A model entry that pr
 models made with different methods takes `multiple-models` and may carry several method
 tags.
 
-The other tags record what is unusual about a model: `weak-lensing` (weak-lensing
-constraints are included), `time-delay-cosmography`, `preliminary`, `method-test` and
-`multiple-models`.
+The other tags record what is unusual about a model: `weak-lensing`, `x-ray` and
+`kinematics` (constraints beyond strong lensing: weak-lensing shear, X-ray data or a gas
+mass component, measured velocity dispersions such as BCG kinematics or member
+dispersions that calibrate the scaling relations), `time-delay-cosmography`,
+`preliminary`, `method-test` and `multiple-models`.
 
 The page already shows the title, the paper, availability, data, software, method and tags, so
 the note should only say what is specific to the model (what it is fitted to, which model

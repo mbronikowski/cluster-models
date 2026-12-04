@@ -15,7 +15,7 @@ models:
     data: [Gemini, ground]
     software: Lenstool
     availability: unknown
-    tags: [weak-lensing]
+    tags: [weak-lensing, kinematics]
     note: |-
       Updated version of the [Verdugo et al. (2020)](#verdugo-et-al-2020) model, with a more
       comprehensive dataset.
@@ -24,4 +24,4 @@ models:
     data: [Gemini, ground]
     software: Lenstool
     availability: unknown
-    tags: [weak-lensing, multiple-models]
+    tags: [weak-lensing, kinematics, multiple-models]

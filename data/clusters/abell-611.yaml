@@ -34,7 +34,7 @@ models:
     data: [HST, Keck, ground]
     software: Lenstool
     availability: unknown
-    tags: [weak-lensing]
+    tags: [weak-lensing, kinematics]
     note: Combined with weak lensing and stellar kinematics of the BCG.
   - title: Donnarumma et al. (2011)
     refs: [2011A&A...528A..73D]
