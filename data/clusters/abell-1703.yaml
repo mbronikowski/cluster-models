@@ -18,9 +18,14 @@ z: 0.282
 models:
   - title: Oguri et al. (2012)
     refs: [2012MNRAS.420.3213O]
+    data: [ground]
+    software: glafic
     availability: unknown
+    tags: [weak-lensing]
   - title: Zitrin et al. (2010)
     refs: [2010MNRAS.408.1916Z]
+    data: [HST, Keck]
+    software: LTM
     availability: unknown
     tags: [multiple-models]
     note: |-
@@ -29,8 +34,11 @@ models:
   - title: Richard et al. (2009)
     refs: [2009A&A...498...37R]
     data: [Keck]
+    software: Lenstool
     availability: unknown
   - title: Limousin et al. (2008)
     refs: [2008A&A...489...23L]
+    data: [HST, Keck, ground]
+    software: Lenstool
     availability: defunct
     note: As of 2025, the model download link in the paper is defunct.

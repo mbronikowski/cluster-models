@@ -17,7 +17,7 @@ models:
   - title: 'VENUS: Allingham et al. (2026b)'
     program: venus
     refs: [arXiv:2611.33142]
-    data: [JWST, HST]
+    data: [JWST, HST, Keck]
     software: AstroLensPy
     availability: upcoming
   - title: 'VENUS: Oguri et al. (2026)'
@@ -29,6 +29,7 @@ models:
   - title: Williams, Sebesta & Liesenborgs (2018)
     refs: [2018MNRAS.480.3140W]
     data: [HST]
+    software: GRALE
     availability: unknown
     note: |-
       Compared with the [Kawamata et al. (2016)](ref:2016ApJ...819..114K) model from the
@@ -45,7 +46,7 @@ models:
       credits and acknowledgement requirements.
   - title: Jauzac et al. (2018)
     refs: [2018MNRAS.481.2901J]
-    data: [HST, ground]
+    data: [HST, Gemini, Keck, ground]
     software: Lenstool
     availability: unknown
     tags: [weak-lensing]
@@ -54,13 +55,13 @@ models:
       to several Mpc.
   - title: Limousin et al. (2016)
     refs: [2016A&A...588A..99L]
-    data: [HST]
+    data: [HST, Keck]
     software: Lenstool
     availability: unknown
     tags: [multiple-models]
   - title: Kawamata et al. (2016)
     refs: [2016ApJ...819..114K]
-    data: [HST]
+    data: [HST, Keck]
     software: glafic
     availability: public
     links:
@@ -70,7 +71,9 @@ models:
     program: clash
     refs: [2015ApJ...801...44Z]
     data: [HST]
+    software: LTM
     availability: public
+    tags: [weak-lensing]
     links:
       - label: Lens models (MAST)
         url: https://archive.stsci.edu/missions/hlsp/clash/macs0717/models/
@@ -81,7 +84,7 @@ models:
     availability: unknown
   - title: Richard et al. (2014)
     refs: [2014MNRAS.444..268R]
-    data: [HST]
+    data: [HST, Keck]
     software: Lenstool
     availability: public
     tags: [weak-lensing]
@@ -91,7 +94,7 @@ models:
     note: Pre-HFF (version 1) CATS model.
   - title: Johnson et al. (2014)
     refs: [2014ApJ...797...48J]
-    data: [HST]
+    data: [HST, Keck]
     software: Lenstool
     availability: public
     links:
@@ -101,6 +104,7 @@ models:
   - title: Medezinski et al. (2013)
     refs: [2013ApJ...777...43M]
     data: [HST, ground]
+    software: LTM
     availability: unknown
     tags: [weak-lensing]
     note: Joint strong- and weak-lensing analysis with wide-field Subaru imaging.
@@ -111,6 +115,8 @@ models:
     availability: unknown
   - title: Zitrin et al. (2011b)
     refs: [2011MNRAS.410.1939Z]
+    data: [HST]
+    software: LTM
     availability: unknown
   - title: Zitrin et al. (2009c)
     refs: [2009ApJ...707L.102Z]

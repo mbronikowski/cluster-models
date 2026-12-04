@@ -31,13 +31,15 @@ models:
   - title: 'SLICE: Cerny et al. (2026a)'
     program: slice
     refs: [2026ApJ..1001...60C]
-    data: [JWST]
+    data: [JWST, HST]
+    software: Lenstool
     availability: upcoming
     note: |-
       The model will be released on the
       [LAM Strong Lensing Cluster Atlas](program:lam-atlas).
   - title: Richard et al. (2007)
     refs: [2007ApJ...662..781R]
+    data: [HST, Keck, ground]
     software: Lenstool
     availability: public
     links:
@@ -45,4 +47,7 @@ models:
         url: https://projets.lam.fr/projects/lenstool/wiki
   - title: Smith et al. (2005)
     refs: [2005MNRAS.359..417S]
+    data: [HST, Keck]
+    software: Lenstool
     availability: unknown
+    tags: [weak-lensing]

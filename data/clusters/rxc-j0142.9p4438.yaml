@@ -21,6 +21,7 @@ models:
     program: relics
     refs: [2018ApJ...859..159C]
     data: [HST]
+    software: Lenstool
     availability: public
     tags: [multiple-models]
     links:

@@ -18,15 +18,19 @@ z: 0.099
 models:
   - title: Massey et al. (2018)
     refs: [2018MNRAS.477..669M]
-    data: [ALMA, MUSE]
+    data: [HST, MUSE, ALMA]
+    software: Lenstool
     availability: unknown
     tags: [multiple-models]
   - title: Massey et al. (2015)
     refs: [2015MNRAS.449.3393M]
+    data: [HST, MUSE, ground]
+    software: Lenstool
     availability: unknown
     tags: [multiple-models]
   - title: Mohammed et al. (2014)
     refs: [2014MNRAS.439.2651M]
+    software: GRALE
     availability: unknown
     note: |-
       Modelled in the same paper as [Abell 1689](cluster:abell-1689) and
@@ -34,4 +38,5 @@ models:
   - title: Carrasco et al. (2010)
     refs: [2010ApJ...715L.160C]
     data: [Gemini]
+    software: Lenstool
     availability: unknown

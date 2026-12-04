@@ -24,7 +24,8 @@ models:
   - title: 'SLICE: Cerny et al. (2026a)'
     program: slice
     refs: [2026ApJ..1001...60C]
-    data: [JWST]
+    data: [JWST, HST, Keck]
+    software: Lenstool
     availability: upcoming
     note: |-
       The model will be released on the
@@ -45,8 +46,9 @@ models:
     availability: unknown
   - title: Hsu et al. (2013)
     refs: [2013MNRAS.429..833H]
+    data: [HST, Keck]
+    software: Lenstool
     availability: unknown
-
 notes: |-
   RELICS and VENUS list this field under the name Abell 3192.
   [Abell 3192](cluster:abell-3192) (z = 0.168), 2.5' away, is a foreground cluster

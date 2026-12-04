@@ -31,4 +31,7 @@ models:
     availability: unknown
   - title: Smith et al. (2005)
     refs: [2005MNRAS.359..417S]
+    data: [HST]
+    software: Lenstool
     availability: unknown
+    tags: [weak-lensing]

@@ -18,7 +18,7 @@ models:
   - title: 'VENUS: Allingham et al. (2026b)'
     program: venus
     refs: [arXiv:2611.33142]
-    data: [JWST, HST]
+    data: [JWST, HST, MUSE, ground]
     software: AstroLensPy
     availability: upcoming
   - title: 'VENUS: Oguri et al. (2026)'
@@ -29,7 +29,8 @@ models:
     availability: upcoming
   - title: Diego et al. (2025)
     refs: [2025A&A...703A.207D]
-    data: [JWST]
+    data: [JWST, HST, MUSE]
+    software: WSLAP+
     availability: unknown
   - title: Limousin et al. (2025a)
     refs: [2025A&A...693A..33L]
@@ -40,7 +41,8 @@ models:
   - title: 'CANUCS: Gledhill et al. (2024)'
     program: canucs
     refs: [2024ApJ...973...77G]
-    data: [JWST]
+    data: [JWST, HST, MUSE]
+    software: Lenstool
     availability: public
     links:
       - label: CANUCS DR1 lens models
@@ -54,7 +56,8 @@ models:
   - title: Niemiec et al. (2023)
     program: buffalo
     refs: [2023MNRAS.524.2883N]
-    data: [HST]
+    data: [HST, MUSE, ground]
+    software: Lenstool
     availability: public
     tags: [weak-lensing]
     links:
@@ -73,12 +76,14 @@ models:
       images.
   - title: Ghosh et al. (2021)
     refs: [2021MNRAS.506.6144G]
+    data: [HST, MUSE]
     software: GRALE
     availability: on-request
   - title: Richard et al. (2021)
     program: muse-lensing
     refs: [2021A&A...646A..83R]
     data: [HST, MUSE]
+    software: Lenstool
     availability: public
     links:
       - label: Mass model
@@ -110,7 +115,7 @@ models:
     note: Version 4 GLAFIC model.
   - title: Strait et al. (2018)
     refs: [2018ApJ...868..129S]
-    data: [HST, MUSE]
+    data: [HST, MUSE, ground]
     software: SWUnited
     availability: public
     tags: [weak-lensing]
@@ -120,6 +125,7 @@ models:
   - title: Lagattuta et al. (2017)
     refs: [2017MNRAS.469.3946L]
     data: [HST, MUSE]
+    software: Lenstool
     availability: unknown
   - title: Hubble Frontier Fields
     program: hff
@@ -133,7 +139,7 @@ models:
       credits and acknowledgement requirements.
   - title: Richard et al. (2014)
     refs: [2014MNRAS.444..268R]
-    data: [HST]
+    data: [HST, ground]
     software: Lenstool
     availability: public
     tags: [weak-lensing]
@@ -152,6 +158,7 @@ models:
     note: Pre-HFF (version 1) model by the Sharon team.
   - title: Richard et al. (2010a)
     refs: [2010MNRAS.402L..44R]
+    data: [HST]
     software: Lenstool
     availability: public
     links:

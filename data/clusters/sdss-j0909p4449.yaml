@@ -8,6 +8,7 @@ z: 0.9
 models:
   - title: Shu et al. (2018)
     refs: [2018MNRAS.481L.136S]
+    data: [Gemini, ground]
     availability: unknown
     note: |-
       Discovery paper of the [cluster-lensed quasar](transient:sdss-j0909p4449-agn), with a

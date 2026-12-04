@@ -16,7 +16,10 @@ z: 0.328
 models:
   - title: Zitrin et al. (2011c)
     refs: [2011MNRAS.413.1753Z]
+    data: [HST, Keck]
+    software: LTM
     availability: unknown
   - title: Franx et al. (1997)
     refs: [1997ApJ...486L..75F]
+    data: [HST, Keck]
     availability: unknown

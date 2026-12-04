@@ -27,7 +27,8 @@ models:
   - title: 'RELICS: Cibirka et al. (2018)'
     program: relics
     refs: [2018ApJ...863..145C]
-    data: [HST]
+    data: [HST, Keck]
+    software: LTM
     availability: public
     tags: [multiple-models]
     links:
@@ -36,6 +37,8 @@ models:
     note: MAST provides models made with glafic and LTM (Zitrin).
   - title: Zitrin et al. (2011b)
     refs: [2011MNRAS.410.1939Z]
+    data: [HST]
+    software: LTM
     availability: unknown
   - title: Bradac et al. (2008)
     refs: [2008ApJ...687..959B]

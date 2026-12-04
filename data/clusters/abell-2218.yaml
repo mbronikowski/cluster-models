@@ -18,6 +18,7 @@ programs: [locuss]
 models:
   - title: Mohammed et al. (2014)
     refs: [2014MNRAS.439.2651M]
+    software: GRALE
     availability: unknown
     note: |-
       Modelled in the same paper as [Abell 1689](cluster:abell-1689) and
@@ -33,4 +34,7 @@ models:
         url: https://projets.lam.fr/projects/lenstool/wiki
   - title: Smith et al. (2005)
     refs: [2005MNRAS.359..417S]
+    data: [HST]
+    software: Lenstool
     availability: unknown
+    tags: [weak-lensing]

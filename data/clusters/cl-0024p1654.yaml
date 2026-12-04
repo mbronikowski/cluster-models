@@ -10,12 +10,16 @@ z: 0.394
 models:
   - title: Wagner et al. (2018)
     refs: [2018A&A...612A..17W]
+    software: Lenstool
     availability: unknown
     tags: [multiple-models]
   - title: Zitrin et al. (2009a)
     refs: [2009MNRAS.396.1985Z]
+    data: [HST]
+    software: LTM
     availability: unknown
   - title: Liesenborgs et al. (2008)
     refs: [2008MNRAS.389..415L]
+    data: [HST]
     software: GRALE
     availability: unknown

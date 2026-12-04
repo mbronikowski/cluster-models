@@ -10,6 +10,6 @@ models:
   - title: 'LoCuSS: Richard et al. (2010b)'
     program: locuss
     refs: [2010MNRAS.404..325R]
-    data: [HST]
+    data: [HST, Keck, ground]
     software: Lenstool
     availability: unknown

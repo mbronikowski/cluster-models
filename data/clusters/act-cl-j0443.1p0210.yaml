@@ -12,11 +12,16 @@ z: 0.19
 models:
   - title: Carrasco et al. (2021)
     refs: [2021ApJ...918...61C]
+    data: [Gemini, ground]
+    software: Lenstool
     availability: unknown
+    tags: [weak-lensing]
     note: |-
       Updated version of the [Verdugo et al. (2020)](#verdugo-et-al-2020) model, with a more
       comprehensive dataset.
   - title: Verdugo et al. (2020)
     refs: [2020ApJ...897....4V]
+    data: [Gemini, ground]
+    software: Lenstool
     availability: unknown
-    tags: [parametric, multiple-models]
+    tags: [weak-lensing, multiple-models]

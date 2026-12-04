@@ -10,13 +10,12 @@ z: 0.773
 models:
   - title: Rzepecki et al. (2007)
     refs: [2007A&A...471..743R]
-    data: [HST]
+    data: [HST, ground]
     availability: unknown
     tags: [parametric]
     note: |-
       Parametric model from HST/WFPC2 imaging, constrained by two multiple-image systems
       including the z = 4.87 arc.
-
 notes: |-
   Position: the two central BCGs, as used by
   [Rzepecki et al. (2007)](ref:2007A&A...471..743R). The cluster lenses a bright galaxy at z

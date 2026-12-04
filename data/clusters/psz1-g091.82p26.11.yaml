@@ -14,7 +14,8 @@ models:
   - title: 'SLICE: Cerny et al. (2026a)'
     program: slice
     refs: [2026ApJ..1001...60C]
-    data: [JWST]
+    data: [JWST, HST]
+    software: Lenstool
     availability: upcoming
     note: |-
       The model will be released on the

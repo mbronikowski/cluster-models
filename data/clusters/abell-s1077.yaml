@@ -28,10 +28,14 @@ models:
     note: Lenstool model fitted jointly to 16 multiple-image systems and Chandra X-ray data.
   - title: Campusano et al. (2001)
     refs: [2001A&A...378..394C]
+    data: [HST, ground]
+    software: Lenstool
     availability: unknown
     note: |-
       Updated version of the [Natarajan et al. (1998)](#natarajan-et-al-1998) model, using
       VLT spectroscopy.
   - title: Natarajan et al. (1998)
     refs: [1998ApJ...499..600N]
+    data: [HST, ground]
     availability: unknown
+    tags: [weak-lensing]

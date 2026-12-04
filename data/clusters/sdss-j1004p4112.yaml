@@ -8,18 +8,24 @@ z: 0.68
 models:
   - title: Martínez-Arrizabalaga et al. (2024)
     refs: [2024A&A...682A.187M]
+    software: WSLAP+
     availability: unknown
-    tags: [free-form, time-delay-cosmography]
+    tags: [time-delay-cosmography]
   - title: Perera et al. (2024)
     refs: [2024MNRAS.527.2639P]
+    software: GRALE
     availability: on-request
-    tags: [free-form, hybrid, multiple-models]
+    tags: [multiple-models]
   - title: Liu et al. (2023)
     refs: [2023PhRvD.108h3532L]
+    data: [HST]
+    software: glafic
     availability: unknown
     tags: [time-delay-cosmography]
   - title: Napier et al. (2023b)
     refs: [2023ApJ...959..134N]
+    data: [HST]
+    software: Lenstool
     availability: unknown
     tags: [time-delay-cosmography]
     note: |-
@@ -27,15 +33,21 @@ models:
       [SDSS J2222+2745](cluster:sdss-j2222p2745) for a time-delay H0 measurement.
   - title: Forés-Toribio et al. (2022)
     refs: [2022ApJ...937...35F]
+    software: glafic
     availability: unknown
   - title: Mohammed et al. (2015)
     refs: [2015PASJ...67...21M]
+    software: GRALE
     availability: unknown
   - title: Oguri et al. (2012)
     refs: [2012MNRAS.420.3213O]
+    data: [ground]
+    software: glafic
     availability: unknown
+    tags: [weak-lensing]
   - title: Oguri (2010)
     refs: [2010PASJ...62.1017O]
+    data: [Keck]
     software: glafic
     availability: public
     links:
@@ -43,6 +55,7 @@ models:
         url: https://www.slac.stanford.edu/~oguri/glafic/index_v1.html
   - title: Liesenborgs et al. (2009)
     refs: [2009MNRAS.397..341L]
+    data: [HST]
     software: GRALE
     availability: unknown
   - title: Kawano & Oguri (2006)
@@ -54,6 +67,7 @@ models:
       distribution of quasar time delays.
   - title: Sharon et al. (2005)
     refs: [2005ApJ...629L..73S]
+    data: [HST, Keck]
     availability: unknown
   - title: Williams & Saha (2004)
     refs: [2004AJ....128.2631W]
@@ -63,9 +77,10 @@ models:
     note: Free-form (pixellated) models of the quadruple quasar, made with PixeLens.
   - title: Oguri et al. (2004)
     refs: [2004ApJ...605...78O]
-    data: [ground]
+    data: [Keck, ground]
     availability: unknown
     tags: [parametric, multiple-models]
     note: |-
-      A range of models from the discovery follow-up; they place the potential centre off the
+      A range of models from the discovery follow-up; they place the potential centre off
+      the
       brightest cluster galaxy, elongated north-south, with large shear.

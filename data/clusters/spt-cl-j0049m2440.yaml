@@ -13,5 +13,7 @@ z: 0.527
 models:
   - title: Mahler et al. (2025)
     refs: [2025ApJ...980...48M]
+    data: [HST, Gemini, ground]
+    software: Lenstool
     availability: unknown
     note: Modelled in the same paper as [SPT-CL J2325-4111](cluster:spt-cl-j2325m4111).

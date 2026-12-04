@@ -29,7 +29,8 @@ models:
     availability: upcoming
   - title: Somma et al. (2025)
     refs: [2025A&A...698A.161S]
-    data: [MUSE]
+    data: [HST, MUSE]
+    software: GLEE
     availability: unknown
   - title: RELICS
     program: relics
@@ -42,6 +43,6 @@ models:
     note: MAST provides models made with glafic and Lenstool.
   - title: Furtak et al. (2023a)
     refs: [2023MNRAS.522.5142F]
-    data: [HST, MUSE]
+    data: [HST, MUSE, ground]
     software: Zitrin-analytic
     availability: on-request

@@ -10,11 +10,13 @@ models:
   - title: Abedi et al. (2026)
     refs: [arXiv:2606.20804]
     data: [JWST, HST]
+    software: Lenstool
     availability: unknown
   - title: 'SGAS: Sharon et al. (2020)'
     program: sgas
     refs: [2020ApJS..247...12S]
-    data: [HST]
+    data: [HST, Gemini]
+    software: Lenstool
     availability: public
     links:
       - label: Lens models (MAST SGAS page)

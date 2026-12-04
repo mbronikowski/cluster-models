@@ -15,7 +15,7 @@ models:
   - title: 'VENUS: Allingham et al. (2026b)'
     program: venus
     refs: [arXiv:2611.33142]
-    data: [JWST, HST]
+    data: [JWST, HST, MUSE]
     software: AstroLensPy
     availability: upcoming
   - title: 'VENUS: Oguri et al. (2026)'
@@ -28,6 +28,7 @@ models:
     program: muse-lensing
     refs: [2021A&A...646A..83R]
     data: [HST, MUSE]
+    software: Lenstool
     availability: public
     links:
       - label: Mass model
@@ -40,6 +41,8 @@ models:
   - title: Caminha et al. (2019)
     program: clash-vlt
     refs: [2019A&A...632A..36C]
+    data: [HST, MUSE, ground]
+    software: Lenstool
     availability: public
     links:
       - label: Model files (A&A data products, CDS)
@@ -52,8 +55,10 @@ models:
   - title: 'CLASH: Zitrin et al. (2015)'
     program: clash
     refs: [2015ApJ...801...44Z]
-    data: [HST]
+    data: [HST, ground]
+    software: LTM
     availability: public
+    tags: [weak-lensing]
     links:
       - label: Lens models (MAST)
         url: https://archive.stsci.edu/missions/hlsp/clash/macs0329/models/

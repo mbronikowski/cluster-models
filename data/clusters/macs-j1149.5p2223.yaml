@@ -19,7 +19,7 @@ models:
   - title: 'VENUS: Allingham et al. (2026b)'
     program: venus
     refs: [arXiv:2611.33142]
-    data: [JWST, HST]
+    data: [JWST, HST, MUSE, Keck]
     software: AstroLensPy
     availability: upcoming
   - title: 'VENUS: Oguri et al. (2026)'
@@ -49,7 +49,7 @@ models:
       images. Four models weight the two kinds of constraint differently.
   - title: Schuldt et al. (2024)
     refs: [2024A&A...689A..42S]
-    data: [MUSE]
+    data: [HST, MUSE]
     availability: public
     links:
       - label: Model download
@@ -67,6 +67,8 @@ models:
       [Grillo et al. (2020)](#grillo-et-al-2020) modelling.
   - title: Zitrin (2021)
     refs: [2021ApJ...919...54Z]
+    data: [HST]
+    software: Zitrin-analytic
     availability: public
     tags: [multiple-models]
     links:
@@ -94,7 +96,7 @@ models:
         url: https://archive.stsci.edu/pub/hlsp/frontier/macs1149/models/bradac/
   - title: Grillo et al. (2016)
     refs: [2016ApJ...822...78G]
-    data: [MUSE]
+    data: [HST, MUSE]
     availability: public
     links:
       - label: Model download
@@ -132,7 +134,7 @@ models:
       [SN Refsdal](transient:sn-refsdal) before it was observed.
   - title: Kawamata et al. (2016)
     refs: [2016ApJ...819..114K]
-    data: [HST]
+    data: [HST, MUSE, Gemini, Keck]
     software: glafic
     availability: public
     links:
@@ -141,8 +143,10 @@ models:
   - title: 'CLASH: Zitrin et al. (2015)'
     program: clash
     refs: [2015ApJ...801...44Z]
-    data: [HST]
+    data: [HST, Keck]
+    software: LTM
     availability: public
+    tags: [weak-lensing]
     links:
       - label: Lens models (MAST)
         url: https://archive.stsci.edu/missions/hlsp/clash/macs1149/models/
@@ -154,7 +158,7 @@ models:
     note: Made to predict the reappearance of [SN Refsdal](transient:sn-refsdal).
   - title: Sharon & Johnson (2015)
     refs: [2015ApJ...800L..26S]
-    data: [HST]
+    data: [HST, Keck]
     software: Lenstool
     availability: public
     links:
@@ -165,7 +169,7 @@ models:
       [SN Refsdal](transient:sn-refsdal).
   - title: Rau et al. (2014)
     refs: [2014MNRAS.443..957R]
-    data: [HST]
+    data: [HST, Keck]
     software: other
     availability: unknown
     note: |-
@@ -173,7 +177,7 @@ models:
       it with a model fitted to image positions.
   - title: Richard et al. (2014)
     refs: [2014MNRAS.444..268R]
-    data: [HST]
+    data: [HST, Keck]
     software: Lenstool
     availability: public
     tags: [weak-lensing]
@@ -183,7 +187,7 @@ models:
     note: Pre-HFF (version 1) CATS model.
   - title: Johnson et al. (2014)
     refs: [2014ApJ...797...48J]
-    data: [HST]
+    data: [HST, Keck, ground]
     software: Lenstool
     availability: public
     links:
@@ -192,6 +196,8 @@ models:
     note: Pre-HFF (version 1) model by the Sharon team.
   - title: Zitrin et al. (2011b)
     refs: [2011MNRAS.410.1939Z]
+    data: [HST, Keck]
+    software: LTM
     availability: unknown
   - title: Zitrin et al. (2009b)
     refs: [2009ApJ...703L.132Z]
@@ -200,6 +206,6 @@ models:
     availability: unknown
   - title: Smith et al. (2009)
     refs: [2009ApJ...707L.163S]
-    data: [HST, Keck]
+    data: [HST, Keck, ground]
     software: Lenstool
     availability: unknown

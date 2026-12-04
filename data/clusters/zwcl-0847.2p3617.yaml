@@ -19,5 +19,6 @@ z: 0.377
 models:
   - title: Wong et al. (2017)
     refs: [2017ApJ...844..127W]
+    data: [ground]
     availability: unknown
     tags: [weak-lensing]

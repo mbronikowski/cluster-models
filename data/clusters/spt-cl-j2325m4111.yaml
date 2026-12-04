@@ -15,7 +15,7 @@ models:
   - title: 'VENUS: Allingham et al. (2026b)'
     program: venus
     refs: [arXiv:2611.33142]
-    data: [JWST, HST]
+    data: [JWST, HST, Gemini, ground]
     software: AstroLensPy
     availability: upcoming
   - title: 'VENUS: Oguri et al. (2026)'
@@ -26,5 +26,7 @@ models:
     availability: upcoming
   - title: Mahler et al. (2025)
     refs: [2025ApJ...980...48M]
+    data: [HST, Gemini, ground]
+    software: Lenstool
     availability: unknown
     note: Modelled in the same paper as [SPT-CL J0049-2440](cluster:spt-cl-j0049m2440).

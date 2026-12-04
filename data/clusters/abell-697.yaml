@@ -24,6 +24,7 @@ models:
     program: relics
     refs: [2018ApJ...863..145C]
     data: [HST]
+    software: LTM
     availability: public
     tags: [multiple-models]
     links:
@@ -32,7 +33,7 @@ models:
     note: MAST provides models made with glafic and LTM (Zitrin).
   - title: Metzger & Ma (2000)
     refs: [2000AJ....120.2879M]
-    data: [ground]
+    data: [Keck]
     software: other
     availability: unknown
     tags: [preliminary]

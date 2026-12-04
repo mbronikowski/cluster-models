@@ -10,6 +10,8 @@ models:
   - title: 'TEMPLATES: Florian et al. (2021)'
     program: templates
     refs: [2021ApJ...916...50F, 2020ApJS..247...12S]
+    data: [HST, ground]
+    software: Lenstool
     availability: public
     links:
       - label: Lens model (MAST TEMPLATES page)
@@ -22,6 +24,7 @@ models:
     program: sgas
     refs: [2020ApJS..247...12S]
     data: [HST]
+    software: Lenstool
     availability: public
     links:
       - label: Lens models (MAST SGAS page)

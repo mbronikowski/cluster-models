@@ -33,6 +33,7 @@ models:
     program: relics
     refs: [2018ApJ...858...42A]
     data: [HST]
+    software: LTM
     availability: public
     tags: [multiple-models]
     links:

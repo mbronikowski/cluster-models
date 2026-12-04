@@ -21,7 +21,7 @@ models:
   - title: 'VENUS: Allingham et al. (2026b)'
     program: venus
     refs: [arXiv:2611.33142]
-    data: [JWST, HST]
+    data: [JWST, HST, MUSE]
     software: AstroLensPy
     availability: upcoming
   - title: 'VENUS: Oguri et al. (2026)'
@@ -32,6 +32,7 @@ models:
     availability: upcoming
   - title: Ghosh et al. (2023)
     refs: [2023MNRAS.525.2519G]
+    data: [HST, MUSE]
     software: GRALE
     availability: on-request
   - title: Bina et al. (2016)
@@ -43,11 +44,13 @@ models:
       Refines the [Limousin et al. (2007)](#limousin-et-al-2007) model with MUSE redshifts.
   - title: Diego et al. (2015a)
     refs: [2015MNRAS.446..683D]
+    data: [HST, ground]
     software: WSLAP+
     availability: unknown
     tags: [weak-lensing]
   - title: Mohammed et al. (2014)
     refs: [2014MNRAS.439.2651M]
+    software: GRALE
     availability: unknown
     note: |-
       Modelled in the same paper as [Abell 2218](cluster:abell-2218) and
@@ -56,23 +59,25 @@ models:
     program: locuss
     refs: [2010MNRAS.404..325R]
     data: [HST]
+    software: Lenstool
     availability: unknown
   - title: Coe et al. (2010)
     refs: [2010ApJ...723.1678C]
-    data: [HST]
+    data: [HST, Keck, ground]
     software: other
     availability: unknown
     tags: [free-form]
     note: Made with LensPerfect.
   - title: Jullo et al. (2010)
     refs: [2010Sci...329..924J]
-    data: [HST, ground]
+    data: [HST, Keck, ground]
     software: Lenstool
     availability: unknown
     note: |-
       Used to constrain cosmological parameters from the redshifts of the multiple images.
   - title: Limousin et al. (2007)
     refs: [2007ApJ...668..643L]
+    data: [HST, ground]
     software: Lenstool
     availability: public
     links:

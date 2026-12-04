@@ -36,4 +36,6 @@ models:
     note: MAST provides models made with glafic.
   - title: Zitrin et al. (2011b)
     refs: [2011MNRAS.410.1939Z]
+    data: [HST]
+    software: LTM
     availability: unknown

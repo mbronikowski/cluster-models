@@ -33,7 +33,8 @@ models:
     availability: upcoming
   - title: Rihtaršič et al. (2026)
     refs: [2026A&A...710A.207R]
-    data: [JWST]
+    data: [JWST, HST, MUSE]
+    software: Lenstool
     availability: public
     links:
       - label: Model download (CANUCS)
@@ -42,12 +43,12 @@ models:
         url: https://data.lam.fr/sl-cluster-atlas/home
   - title: Cho et al. (2026)
     refs: [2026ApJ..1005...28C]
-    data: [JWST]
+    data: [JWST, HST, ground]
     availability: unknown
     tags: [weak-lensing]
   - title: Cha et al. (2025)
     refs: [2025ApJ...987L..15C]
-    data: [JWST]
+    data: [JWST, HST]
     software: MARS
     availability: unknown
     tags: [weak-lensing]
@@ -58,6 +59,7 @@ models:
     program: muse-lensing
     refs: [2021A&A...646A..83R]
     data: [HST, MUSE]
+    software: Lenstool
     availability: public
     links:
       - label: Mass model

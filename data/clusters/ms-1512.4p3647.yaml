@@ -12,4 +12,5 @@ z: 0.372
 models:
   - title: Seitz et al. (1998)
     refs: [1998MNRAS.298..945S]
+    data: [HST]
     availability: unknown

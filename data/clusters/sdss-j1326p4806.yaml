@@ -8,5 +8,6 @@ z: 0.396
 models:
   - title: Shu et al. (2019)
     refs: [2019MNRAS.489.4741S]
+    data: [ground]
     availability: unknown
     note: A simple model made to test whether SDSS J1326+4806 is a multiply imaged quasar.

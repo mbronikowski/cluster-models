@@ -13,4 +13,6 @@ z: 0.494
 models:
   - title: Sheu et al. (2024)
     refs: [2024ApJ...973....3S]
+    data: [HST, MUSE]
+    software: lenstronomy
     availability: unknown

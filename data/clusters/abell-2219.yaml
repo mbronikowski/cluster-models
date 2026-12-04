@@ -28,4 +28,7 @@ models:
         url: https://projets.lam.fr/projects/lenstool/wiki
   - title: Smith et al. (2005)
     refs: [2005MNRAS.359..417S]
+    data: [HST, ground]
+    software: Lenstool
     availability: unknown
+    tags: [weak-lensing]

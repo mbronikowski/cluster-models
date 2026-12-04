@@ -17,7 +17,7 @@ models:
   - title: 'VENUS: Allingham et al. (2026b)'
     program: venus
     refs: [arXiv:2611.33142]
-    data: [JWST, HST]
+    data: [JWST, HST, MUSE, ground]
     software: AstroLensPy
     availability: upcoming
   - title: 'VENUS: Oguri et al. (2026)'
@@ -29,14 +29,16 @@ models:
   - title: 'SLICE: Cerny et al. (2026a)'
     program: slice
     refs: [2026ApJ..1001...60C]
-    data: [JWST]
+    data: [JWST, HST, MUSE]
+    software: Lenstool
     availability: upcoming
     note: |-
       The model will be released on the
       [LAM Strong Lensing Cluster Atlas](program:lam-atlas).
   - title: Jauzac et al. (2021)
     refs: [2021MNRAS.508.1206J]
-    data: [HST, MUSE]
+    data: [HST, MUSE, ground]
+    software: Lenstool
     availability: on-request
   - title: Okabe et al. (2020)
     refs: [2020MNRAS.496.2591O]
@@ -46,6 +48,8 @@ models:
   - title: Caminha et al. (2019)
     program: clash-vlt
     refs: [2019A&A...632A..36C]
+    data: [HST, MUSE, ground]
+    software: Lenstool
     availability: public
     links:
       - label: Model files (A&A data products, CDS)
@@ -57,17 +61,21 @@ models:
       2025, the model download link in the paper appears defunct.
   - title: Monna et al. (2017)
     refs: [2017MNRAS.466.4094M]
-    data: [HST, ground]
+    data: [HST, Keck, ground]
     software: GLEE
     availability: unknown
   - title: 'CLASH: Zitrin et al. (2015)'
     program: clash
     refs: [2015ApJ...801...44Z]
     data: [HST]
+    software: LTM
     availability: public
+    tags: [weak-lensing]
     links:
       - label: Lens models (MAST)
         url: https://archive.stsci.edu/missions/hlsp/clash/macs2129/models/
   - title: Zitrin et al. (2011b)
     refs: [2011MNRAS.410.1939Z]
+    data: [HST]
+    software: LTM
     availability: unknown

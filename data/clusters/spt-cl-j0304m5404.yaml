@@ -10,6 +10,8 @@ z: 0.794
 models:
   - title: Roberson et al. (2026)
     refs: [2026ApJ..1009...24R]
+    data: [HST]
+    software: Lenstool
     availability: unknown
     tags: [preliminary]
     note: The authors call the model underconstrained and severely limited.

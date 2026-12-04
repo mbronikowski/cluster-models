@@ -27,14 +27,16 @@ models:
   - title: 'PEARLS: Diego et al. (2023)'
     program: pearls
     refs: [2023A&A...672A...3D]
-    data: [JWST]
+    data: [JWST, HST, MUSE]
+    software: WSLAP+
     availability: public
     links:
       - label: Model download (via the PEARLS website)
         url: https://arizonastateuniversity10.app.box.com/s/3uaxcs83lv996n1sbuy3brzr2nv85ns9
   - title: Caminha et al. (2023)
     refs: [2023A&A...678A...3C]
-    data: [MUSE]
+    data: [HST, MUSE]
+    software: Lenstool
     availability: public
     links:
       - label: Model download (CDS)
@@ -42,7 +44,7 @@ models:
   - title: 'PEARLS: Frye et al. (2023)'
     program: pearls
     refs: [2023ApJ...952...81F]
-    data: [JWST, HST]
+    data: [JWST, HST, MUSE]
     software: LTM
     availability: unknown
   - title: Diego et al. (2020)
@@ -60,6 +62,7 @@ models:
     program: relics
     refs: [2018ApJ...859..159C]
     data: [HST]
+    software: Lenstool
     availability: public
     tags: [multiple-models]
     links:
@@ -68,7 +71,7 @@ models:
     note: MAST provides models made with glafic and Lenstool.
   - title: Zitrin et al. (2013b)
     refs: [2013ApJ...770L..15Z]
-    data: [HST]
+    data: [HST, ground]
     software: LTM
     availability: defunct
     note: |-
