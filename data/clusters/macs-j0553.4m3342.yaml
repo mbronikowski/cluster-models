@@ -30,7 +30,8 @@ models:
   - title: 'SLICE: Cerny et al. (2026a)'
     program: slice
     refs: [2026ApJ..1001...60C]
-    data: [JWST]
+    data: [JWST, HST, MUSE]
+    software: Lenstool
     availability: upcoming
     note: |-
       The model will be released on the
@@ -51,4 +52,6 @@ models:
     availability: unknown
   - title: Ebeling, Qi & Richard (2017)
     refs: [2017MNRAS.471.3305E]
+    data: [HST, Keck]
+    software: Lenstool
     availability: unknown

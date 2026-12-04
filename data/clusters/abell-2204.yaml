@@ -19,7 +19,7 @@ models:
   - title: LoCuSS
     program: locuss
     refs: [2010MNRAS.404..325R]
-    data: [HST]
+    data: [HST, Keck, ground]
     software: Lenstool
     availability: public
     links:

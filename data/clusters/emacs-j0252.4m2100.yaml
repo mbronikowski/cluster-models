@@ -16,4 +16,6 @@ models:
     availability: unknown
   - title: Ebeling et al. (2021)
     refs: [2021MNRAS.508.3663E]
+    data: [HST, MUSE, Keck]
+    software: Lenstool
     availability: unknown

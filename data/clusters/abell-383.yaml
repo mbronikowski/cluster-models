@@ -31,14 +31,15 @@ models:
   - title: 'VENUS: Golubchik et al. (2026)'
     program: venus
     refs: [2026A&A...710A.226G]
-    data: [JWST]
+    data: [JWST, HST, MUSE]
+    software: Zitrin-analytic
     availability: unknown
     note: |-
       Updated version of the [CLASH model](#clash-zitrin-et-al-2015); the lens model is not
       the main focus of the paper.
   - title: Cerny et al. (2025)
     refs: [2025MNRAS.541.2341C]
-    data: [HST, MUSE]
+    data: [HST, MUSE, Keck]
     software: Lenstool
     availability: on-request
     note: |-
@@ -53,13 +54,16 @@ models:
   - title: 'CLASH: Zitrin et al. (2015)'
     program: clash
     refs: [2015ApJ...801...44Z]
-    data: [HST]
+    data: [HST, Keck, ground]
+    software: LTM
     availability: public
+    tags: [weak-lensing]
     links:
       - label: Lens models (MAST)
         url: https://archive.stsci.edu/missions/hlsp/clash/a383/models/
     note: |-
-      Previously, the cluster was studied by [Zitrin et al. (2011a)](ref:2011ApJ...742..117Z)
+      Previously, the cluster was studied by
+      [Zitrin et al. (2011a)](ref:2011ApJ...742..117Z)
       as part of the CLASH program.
   - title: Newman et al. (2013)
     refs: [2013ApJ...765...24N]
@@ -70,7 +74,9 @@ models:
     note: Combined with weak lensing and stellar kinematics of the BCG.
   - title: Newman et al. (2011)
     refs: [2011ApJ...728L..39N]
+    data: [HST, Keck, ground]
     availability: unknown
+    tags: [weak-lensing]
   - title: Richard et al. (2011)
     refs: [2011MNRAS.414L..31R]
     data: [HST, Keck]
@@ -78,13 +84,14 @@ models:
     availability: unknown
   - title: Zitrin et al. (2011a)
     refs: [2011ApJ...742..117Z]
-    data: [HST]
+    data: [HST, Keck]
     software: LTM
     availability: unknown
   - title: 'LoCuSS: Richard et al. (2010b)'
     program: locuss
     refs: [2010MNRAS.404..325R]
     data: [HST]
+    software: Lenstool
     availability: unknown
   - title: Sand et al. (2008)
     refs: [2008ApJ...674..711S]
@@ -94,9 +101,13 @@ models:
     note: Combined with stellar kinematics of the BCG.
   - title: Smith et al. (2005)
     refs: [2005MNRAS.359..417S]
-    availability: unknown
-  - title: Smith et al. (2001)
-    refs: [2001ApJ...552..493S]
-    data: [HST, Keck]
+    data: [HST]
     software: Lenstool
     availability: unknown
+    tags: [weak-lensing]
+  - title: Smith et al. (2001)
+    refs: [2001ApJ...552..493S]
+    data: [HST, Keck, ground]
+    software: Lenstool
+    availability: unknown
+    tags: [weak-lensing]

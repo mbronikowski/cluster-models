@@ -52,6 +52,7 @@ models:
   - title: Jauzac et al. (2021)
     refs: [2021MNRAS.508.1206J]
     data: [HST, MUSE]
+    software: Lenstool
     availability: on-request
   - title: Okabe et al. (2020)
     refs: [2020MNRAS.496.2591O]
@@ -61,6 +62,8 @@ models:
   - title: Caminha et al. (2019)
     program: clash-vlt
     refs: [2019A&A...632A..36C]
+    data: [HST, MUSE, ground]
+    software: Lenstool
     availability: public
     links:
       - label: Model files (A&A data products, CDS)
@@ -74,13 +77,15 @@ models:
     program: clash
     refs: [2015ApJ...801...44Z]
     data: [HST]
+    software: LTM
     availability: public
+    tags: [weak-lensing]
     links:
       - label: Lens models (MAST)
         url: https://archive.stsci.edu/missions/hlsp/clash/rxj2129/models/
   - title: 'LoCuSS: Richard et al. (2010b)'
     program: locuss
     refs: [2010MNRAS.404..325R]
-    data: [HST]
+    data: [HST, Keck]
     software: Lenstool
     availability: unknown

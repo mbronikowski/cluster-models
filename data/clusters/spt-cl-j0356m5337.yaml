@@ -11,9 +11,13 @@ z: 1.035
 models:
   - title: Smith et al. (2025a)
     refs: [2025ApJ...991..142S]
+    data: [HST, MUSE, Gemini, ground]
+    software: Lenstool
     availability: unknown
     tags: [multiple-models]
     note: Updates the [Mahler et al. (2020)](#mahler-et-al-2020) model.
   - title: Mahler et al. (2020)
     refs: [2020ApJ...894..150M]
+    data: [HST, Gemini, ground]
+    software: Lenstool
     availability: unknown

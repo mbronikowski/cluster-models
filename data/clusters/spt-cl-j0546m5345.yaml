@@ -14,7 +14,8 @@ models:
   - title: 'SLICE: Allingham et al. (2025)'
     program: slice
     refs: [2025ApJ...990L..25A]
-    data: [JWST]
+    data: [JWST, HST, Gemini, ground]
+    software: LTM
     availability: public
     links:
       - label: Model download (Zenodo)

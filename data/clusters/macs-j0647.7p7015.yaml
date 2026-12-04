@@ -15,6 +15,8 @@ programs: [clash]
 models:
   - title: Nishida et al. (2025)
     refs: [2025OJAp....8E.123N]
+    data: [JWST, HST]
+    software: glafic
     availability: unknown
     tags: [method-test]
     note: Test case for a proposed method of validating cluster lens models.
@@ -27,10 +29,14 @@ models:
     program: clash
     refs: [2013ApJ...762...32C, 2015ApJ...801...44Z]
     data: [HST]
+    software: LTM
     availability: public
+    tags: [weak-lensing]
     links:
       - label: Lens models (MAST)
         url: https://archive.stsci.edu/missions/hlsp/clash/macs0647/models/
   - title: Zitrin et al. (2011b)
     refs: [2011MNRAS.410.1939Z]
+    data: [HST]
+    software: LTM
     availability: unknown

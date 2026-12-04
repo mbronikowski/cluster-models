@@ -18,7 +18,7 @@ models:
   - title: 'VENUS: Allingham et al. (2026b)'
     program: venus
     refs: [arXiv:2611.33142]
-    data: [JWST, HST]
+    data: [JWST, HST, MUSE]
     software: AstroLensPy
     availability: upcoming
   - title: 'VENUS: Oguri et al. (2026)'
@@ -29,6 +29,8 @@ models:
     availability: upcoming
   - title: Furtak et al. (2024)
     refs: [2024MNRAS.533.2242F]
+    data: [JWST, HST, MUSE, ALMA, Gemini, Keck, ground]
+    software: Zitrin-analytic
     availability: on-request
     note: |-
       Based on newer data; adds a massive, bimodal strong-lensing structure next to the
@@ -36,7 +38,8 @@ models:
   - title: 'ALCS: Fujimoto et al. (2021)'
     program: alcs
     refs: [2021ApJ...911...99F, 2021MNRAS.505.4838L]
-    data: [ALMA]
+    data: [HST, MUSE, ALMA, ground]
+    software: glafic
     availability: unknown
     tags: [multiple-models]
     note: |-

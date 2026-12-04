@@ -27,6 +27,7 @@ models:
   - title: Messa et al. (2026)
     refs: [2026A&A...705A.173M]
     data: [JWST, HST, MUSE]
+    software: glafic
     availability: unknown
     tags: [multiple-models]
     note: |-
@@ -35,6 +36,7 @@ models:
   - title: Bradley et al. (2025)
     refs: [2025ApJ...991...32B]
     data: [JWST, HST]
+    software: Lenstool
     availability: unknown
     tags: [multiple-models]
     note: |-
@@ -48,7 +50,8 @@ models:
   - title: 'RELICS: Paterno-Mahler et al. (2018)'
     program: relics
     refs: [2018ApJ...863..154P]
-    data: [HST]
+    data: [HST, ground]
+    software: Lenstool
     availability: public
     tags: [multiple-models]
     links:

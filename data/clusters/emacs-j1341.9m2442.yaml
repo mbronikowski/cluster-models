@@ -13,8 +13,9 @@ models:
     availability: unknown
   - title: Ebeling et al. (2018)
     refs: [2018ApJ...852L...7E]
+    data: [HST, Gemini, Keck, ground]
+    software: Lenstool
     availability: unknown
-
 notes: |-
   Position: BCG, from [Zalesky & Ebeling (2020)](ref:2020MNRAS.498.1121Z) (before October
   2026 this entry used the position encoded in the eMACS name, 1.4' away).

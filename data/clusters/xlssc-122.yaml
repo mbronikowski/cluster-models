@@ -12,5 +12,6 @@ z: 1.98
 models:
   - title: Finner et al. (2025)
     refs: [2025ApJ...994L..35F]
-    data: [JWST]
+    data: [JWST, HST]
+    software: lenstronomy
     availability: unknown

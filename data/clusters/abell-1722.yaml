@@ -15,6 +15,8 @@ z: 0.328
 models:
   - title: Zitrin (2017)
     refs: [2017ApJ...834...45Z]
+    data: [HST, Keck]
+    software: LTM
     availability: defunct
     note: |-
       As of 2025, the [FTP download](ftp://wise-ftp.tau.ac.il/pub/adiz/MACS1319/) link

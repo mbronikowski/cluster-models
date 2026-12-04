@@ -32,7 +32,8 @@ models:
   - title: 'VENUS: Nakane et al. (2026)'
     program: venus
     refs: [2026ApJ..1010..237N]
-    data: [JWST]
+    data: [JWST, HST]
+    software: Zitrin-analytic
     availability: unknown
     tags: [multiple-models]
   - title: RELICS
@@ -51,4 +52,6 @@ models:
     availability: unknown
   - title: Zitrin et al. (2011b)
     refs: [2011MNRAS.410.1939Z]
+    data: [HST]
+    software: LTM
     availability: unknown

@@ -16,6 +16,7 @@ models:
   - title: Zitrin et al. (2020)
     refs: [2020ApJ...903..137Z]
     data: [HST, Gemini]
+    software: LTM
     availability: defunct
     note: |-
       The download page given in the article (`stsci.edu/~koekemoer/zitrin/RMJ1212`) has

@@ -19,6 +19,7 @@ models:
     program: templates
     refs: [2022arXiv220705709S]
     data: [HST]
+    software: Lenstool
     availability: public
     links:
       - label: Lens model (MAST TEMPLATES page)
@@ -28,6 +29,8 @@ models:
   - title: Tejos et al. (2021)
     program: templates
     refs: [2021MNRAS.507..663T]
+    data: [HST]
+    software: Lenstool
     availability: public
     links:
       - label: Lens model (MAST TEMPLATES page)
@@ -35,9 +38,11 @@ models:
     note: Model of the northern core.
   - title: Oguri et al. (2012)
     refs: [2012MNRAS.420.3213O]
+    data: [ground]
+    software: glafic
     availability: unknown
+    tags: [weak-lensing]
     note: Covers the southern field of the cluster.
-
 notes: |-
   This field includes two separate cluster cores about 2.5' apart, both of which act as
   strong lenses (see e.g. [Oguri et al. 2012](ref:2012MNRAS.420.3213O)): the northern core

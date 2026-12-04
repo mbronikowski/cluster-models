@@ -22,8 +22,10 @@ models:
   - title: 'CLASH: Zitrin et al. (2015)'
     program: clash
     refs: [2015ApJ...801...44Z]
-    data: [HST]
+    data: [HST, Keck]
+    software: LTM
     availability: public
+    tags: [weak-lensing]
     links:
       - label: Lens models (MAST)
         url: https://archive.stsci.edu/missions/hlsp/clash/a611/models/
@@ -36,11 +38,12 @@ models:
     note: Combined with weak lensing and stellar kinematics of the BCG.
   - title: Donnarumma et al. (2011)
     refs: [2011A&A...528A..73D]
-    data: [HST]
+    data: [HST, ground]
     software: Lenstool
     availability: unknown
   - title: LoCuSS
     program: locuss
     refs: [2010MNRAS.404..325R]
-    data: [HST]
+    data: [HST, Keck, ground]
+    software: Lenstool
     availability: unknown

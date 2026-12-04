@@ -27,15 +27,18 @@ models:
     note: Several independent models used to measure H0 from [SN H0pe](transient:sn-h0pe).
   - title: Frye et al. (2024)
     refs: [2024ApJ...961..171F]
-    data: [JWST]
+    data: [JWST, HST, ground]
+    software: LTM
     availability: unknown
     note: The paper also reports the discovery of [SN H0pe](transient:sn-h0pe).
   - title: Frye et al. (2019)
     refs: [2019ApJ...871...51F]
+    data: [HST, Gemini, ground]
+    software: LTM
     availability: unknown
   - title: Canameras et al. (2018)
     refs: [2018A&A...620A..60C]
-    data: [HST, ground]
+    data: [HST, Gemini, ground]
     software: Lenstool
     availability: unknown
     tags: [multiple-models]

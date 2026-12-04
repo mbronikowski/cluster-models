@@ -18,7 +18,7 @@ models:
   - title: 'VENUS: Allingham et al. (2026b)'
     program: venus
     refs: [arXiv:2611.33142]
-    data: [JWST, HST]
+    data: [JWST, HST, MUSE]
     software: AstroLensPy
     availability: upcoming
   - title: 'VENUS: Oguri et al. (2026)'
@@ -48,7 +48,7 @@ models:
   - title: LoCuSS
     program: locuss
     refs: [2010MNRAS.404..325R]
-    data: [HST]
+    data: [HST, Keck, ground]
     software: Lenstool
     availability: public
     links:

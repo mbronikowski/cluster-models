@@ -11,13 +11,12 @@ z: 0.583
 models:
   - title: Verdugo et al. (2007)
     refs: [2007ApJ...664..702V]
-    data: [HST]
+    data: [HST, Keck]
     software: Lenstool
     availability: unknown
     note: |-
       Bimodal parametric model constrained by a double arc, confirming that the cluster
       consists of two gravitationally bound structures.
-
 notes: |-
   Position: the brightest cluster galaxy (galaxy a in
   [Verdugo et al. 2007](ref:2007ApJ...664..702V)).

@@ -10,6 +10,8 @@ z: 0.489
 models:
   - title: Napier et al. (2023b)
     refs: [2023ApJ...959..134N]
+    data: [HST, Gemini]
+    software: Lenstool
     availability: unknown
     tags: [time-delay-cosmography]
     note: |-
@@ -17,16 +19,22 @@ models:
       [SDSS J1029+2623](cluster:sdss-j1029p2623) for a time-delay H0 measurement.
   - title: Acebron et al. (2022a)
     refs: [2022A&A...668A.142A]
+    data: [HST, MUSE]
+    software: Lenstool
     availability: unknown
     note: |-
       The paper also studies the [multiply imaged quasar](transient:sdss-j2222p2745-agn).
   - title: Sharon et al. (2017)
     refs: [2017ApJ...835....5S]
+    data: [HST, Gemini]
+    software: Lenstool
     availability: unknown
     note: Includes time-delay predictions for the multiply imaged quasar.
   - title: Dahle et al. (2013)
     refs: [2013ApJ...773..146D]
     data: [ground]
+    software: Lenstool
     availability: unknown
-    tags: [parametric]
-    note: Parametric models from the discovery paper, constrained by the quasar images and a giant arc at z = 2.30.
+    note: |-
+      Parametric models from the discovery paper, constrained by the quasar images and a
+      giant arc at z = 2.30.

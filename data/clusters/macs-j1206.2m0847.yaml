@@ -17,7 +17,7 @@ models:
   - title: 'VENUS: Allingham et al. (2026b)'
     program: venus
     refs: [arXiv:2611.33142]
-    data: [JWST, HST]
+    data: [JWST, HST, MUSE, ground]
     software: AstroLensPy
     availability: upcoming
   - title: 'VENUS: Oguri et al. (2026)'
@@ -28,19 +28,24 @@ models:
     availability: upcoming
   - title: Limousin et al. (2022)
     refs: [2022A&A...664A..90L]
+    data: [HST, MUSE]
+    software: Lenstool
     availability: unknown
-    tags: [parametric, multiple-models]
+    tags: [multiple-models]
     note: |-
       Two-, three- and four-clump parametric models that revisit the
       [Bergamini et al. (2019)](#bergamini-et-al-2019) model.
   - title: Chen et al. (2021)
     refs: [2021MNRAS.504.2629C]
+    data: [HST, MUSE, ground]
+    software: Lenstool
     availability: unknown
     note: Fine-tuned to reproduce the features of two lensed galaxies.
   - title: Richard et al. (2021)
     program: muse-lensing
     refs: [2021A&A...646A..83R]
     data: [HST, MUSE]
+    software: Lenstool
     availability: public
     links:
       - label: Mass model
@@ -52,6 +57,8 @@ models:
     availability: unknown
   - title: Bergamini et al. (2019)
     refs: [2019A&A...631A.130B]
+    data: [HST, MUSE, ground]
+    software: Lenstool
     availability: public
     links:
       - label: Model download
@@ -60,6 +67,7 @@ models:
         url: https://www.fe.infn.it/astro/lensing/
   - title: Bonamigo et al. (2018)
     refs: [2018ApJ...864...98B]
+    data: [HST, MUSE, ground]
     availability: public
     links:
       - label: Model download
@@ -68,6 +76,8 @@ models:
         url: https://www.fe.infn.it/astro/lensing/
   - title: Caminha et al. (2017b)
     refs: [2017A&A...607A..93C]
+    data: [HST, MUSE, ground]
+    software: Lenstool
     availability: public
     links:
       - label: Model download

@@ -11,10 +11,13 @@ z: 0.443
 models:
   - title: Sharon et al. (2022a)
     refs: [2022ApJ...941..203S]
+    data: [HST, MUSE]
+    software: Lenstool
     availability: unknown
-  - title: Pignatoro et al. (2021)
+  - title: Pignataro et al. (2021)
     refs: [2021A&A...655A..81P]
+    data: [HST, MUSE]
+    software: Lenstool
     availability: unknown
-
 notes: |-
   The galaxy cluster lenses the [Sunburst Arc](https://esahubble.org/images/heic1920a/).

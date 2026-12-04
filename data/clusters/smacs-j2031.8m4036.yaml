@@ -10,7 +10,7 @@ models:
   - title: 'VENUS: Allingham et al. (2026b)'
     program: venus
     refs: [arXiv:2611.33142]
-    data: [JWST, HST]
+    data: [JWST, HST, MUSE]
     software: AstroLensPy
     availability: upcoming
   - title: 'VENUS: Oguri et al. (2026)'
@@ -22,7 +22,8 @@ models:
   - title: 'SLICE: Cerny et al. (2026a)'
     program: slice
     refs: [2026ApJ..1001...60C]
-    data: [JWST]
+    data: [JWST, HST, MUSE]
+    software: Lenstool
     availability: upcoming
     note: |-
       The model will be released on the
@@ -31,6 +32,7 @@ models:
     program: muse-lensing
     refs: [2021A&A...646A..83R]
     data: [HST, MUSE]
+    software: Lenstool
     availability: public
     links:
       - label: Mass model

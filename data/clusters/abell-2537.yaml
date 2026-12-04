@@ -17,7 +17,7 @@ models:
   - title: 'VENUS: Allingham et al. (2026b)'
     program: venus
     refs: [arXiv:2611.33142]
-    data: [JWST, HST]
+    data: [JWST, HST, ground]
     software: AstroLensPy
     availability: upcoming
   - title: 'VENUS: Oguri et al. (2026)'
@@ -34,7 +34,8 @@ models:
   - title: 'RELICS: Cerny et al. (2018)'
     program: relics
     refs: [2018ApJ...859..159C]
-    data: [HST]
+    data: [HST, ground]
+    software: Lenstool
     availability: public
     tags: [multiple-models]
     links:

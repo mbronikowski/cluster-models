@@ -8,6 +8,8 @@ z: 0.61
 models:
   - title: Martinez et al. (2023)
     refs: [2023ApJ...946...63M]
+    data: [ground]
+    software: Lenstool
     availability: unknown
     note: |-
       Discovery paper of the [multiply imaged quasar](transient:cool-j0542m2125-agn) lensed

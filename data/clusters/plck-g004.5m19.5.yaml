@@ -36,7 +36,7 @@ models:
   - title: 'VENUS: Yanagisawa et al. (2026)'
     program: venus
     refs: [arXiv:2601.06015]
-    data: [JWST, HST]
+    data: [JWST, HST, MUSE]
     software: Zitrin-analytic
     availability: unknown
   - title: Sifon et al. (2014)

@@ -18,7 +18,7 @@ programs: [locuss, muse-lensing]
 models:
   - title: Abriola et al. (2025)
     refs: [2025A&A...704A.338A]
-    data: [Euclid]
+    data: [MUSE, Euclid]
     availability: unknown
     tags: [parametric]
     note: Based on the Euclid Early Release Observations.

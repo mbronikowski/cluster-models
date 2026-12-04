@@ -37,7 +37,7 @@ models:
     availability: upcoming
   - title: Patel et al. (2026)
     refs: [doi:10.1093/mnras/stag1849]
-    data: [JWST, HST]
+    data: [JWST, HST, ground]
     software: Lenstool
     availability: public
     tags: [weak-lensing]
@@ -53,7 +53,8 @@ models:
   - title: 'GLASS-JWST: Bergamini et al. (2023c)'
     program: glass-jwst
     refs: [2023ApJ...952...84B]
-    data: [JWST]
+    data: [JWST, HST, MUSE, ground]
+    software: Lenstool
     availability: public
     links:
       - label: Model download
@@ -61,7 +62,8 @@ models:
   - title: 'UNCOVER: Furtak et al. (2023b)'
     program: uncover
     refs: [2023MNRAS.523.4568F, 2025ApJ...982...51P]
-    data: [JWST]
+    data: [JWST, HST, MUSE]
+    software: Zitrin-analytic
     availability: public
     links:
       - label: Lens model v2.0 (UNCOVER DR4)
@@ -73,6 +75,8 @@ models:
       [Price et al. (2025)](ref:2025ApJ...982...51P) when using this model.
   - title: Bergamini et al. (2023a)
     refs: [2023A&A...670A..60B]
+    data: [HST, MUSE, ground]
+    software: Lenstool
     availability: public
     status: superseded
     links:
@@ -85,6 +89,7 @@ models:
     program: muse-lensing
     refs: [2021A&A...646A..83R]
     data: [HST, MUSE]
+    software: Lenstool
     availability: public
     links:
       - label: Mass model
@@ -92,13 +97,14 @@ models:
     note: Pre-_JWST_ model.
   - title: Sebesta et al. (2019)
     refs: [2019MNRAS.488.3251S]
+    data: [HST, ground]
     software: GRALE
     availability: unknown
   - title: Mahler et al. (2018)
     refs: [2018MNRAS.473..663M]
-    data: [HST, MUSE]
+    data: [HST, MUSE, Keck, ground]
+    software: Lenstool
     availability: unknown
-    tags: [parametric]
   - title: Hubble Frontier Fields
     program: hff
     data: [HST]
@@ -111,6 +117,7 @@ models:
       credits and acknowledgement requirements.
   - title: Mistele & Durakovic (2024)
     refs: [doi:10.33232/001c.127612]
+    data: [ground]
     availability: unknown
     tags: [weak-lensing, method-test]
     note: |-
@@ -119,7 +126,7 @@ models:
       test case.
   - title: Kawamata et al. (2018)
     refs: [2018ApJ...855....4K]
-    data: [HST]
+    data: [HST, MUSE]
     software: glafic
     availability: public
     links:
@@ -128,7 +135,7 @@ models:
     note: Version 4 GLAFIC model.
   - title: Kawamata et al. (2016)
     refs: [2016ApJ...819..114K]
-    data: [HST]
+    data: [HST, ground]
     software: glafic
     availability: public
     links:
@@ -142,7 +149,7 @@ models:
     tags: [weak-lensing]
   - title: Jauzac et al. (2015b)
     refs: [2015MNRAS.452.1437J]
-    data: [HST]
+    data: [HST, ground]
     software: Lenstool
     availability: unknown
   - title: Wang et al. (2015)
@@ -153,7 +160,7 @@ models:
     tags: [weak-lensing]
   - title: Richard et al. (2014)
     refs: [2014MNRAS.444..268R]
-    data: [HST]
+    data: [HST, ground]
     software: Lenstool
     availability: public
     tags: [weak-lensing]
@@ -163,7 +170,7 @@ models:
     note: Pre-HFF (version 1) CATS model.
   - title: Johnson et al. (2014)
     refs: [2014ApJ...797...48J]
-    data: [HST]
+    data: [HST, ground]
     software: Lenstool
     availability: public
     links:
@@ -184,6 +191,7 @@ models:
   - title: Merten et al. (2011)
     refs: [2011MNRAS.417..333M]
     data: [HST, ground]
+    software: SWUnited
     availability: unknown
     tags: [weak-lensing]
     note: Joint strong- and weak-lensing reconstruction.

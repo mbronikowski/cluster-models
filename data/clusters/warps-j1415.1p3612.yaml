@@ -14,5 +14,6 @@ z: 1.03
 models:
   - title: Huang et al. (2009)
     refs: [2009ApJ...707L..12H]
+    data: [HST, ground]
     availability: unknown
     note: The paper reports a multiply imaged galaxy at z = 3.9 behind the cluster.

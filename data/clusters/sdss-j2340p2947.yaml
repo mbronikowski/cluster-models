@@ -11,4 +11,6 @@ z: 0.485
 models:
   - title: Florian et al. (2021)
     refs: [2021ApJ...916...50F]
+    data: [HST, Gemini, Keck, ground]
+    software: Lenstool
     availability: unknown

@@ -24,6 +24,7 @@ models:
       to update it once they are.
   - title: Mistele & Durakovic (2024)
     refs: [doi:10.33232/001c.127612]
+    data: [ground]
     availability: unknown
     tags: [weak-lensing, method-test]
     note: |-
@@ -32,11 +33,13 @@ models:
       test case.
   - title: Morandi et al. (2012)
     refs: [2012MNRAS.425.2069M]
+    data: [HST, ground]
+    software: Lenstool
     availability: unknown
   - title: LoCuSS
     program: locuss
     refs: [2010MNRAS.404..325R]
-    data: [HST]
+    data: [HST, Keck, ground]
     software: Lenstool
     availability: public
     links:
@@ -44,4 +47,7 @@ models:
         url: https://projets.lam.fr/projects/lenstool/wiki
   - title: Smith et al. (2005)
     refs: [2005MNRAS.359..417S]
+    data: [HST]
+    software: Lenstool
     availability: unknown
+    tags: [weak-lensing]

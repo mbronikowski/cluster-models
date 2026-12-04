@@ -24,6 +24,7 @@ models:
     program: relics
     refs: [2022Natur.603..815W]
     data: [HST]
+    software: LTM
     availability: public
     tags: [multiple-models]
     links:
@@ -31,5 +32,6 @@ models:
         url: https://archive.stsci.edu/hlsps/relics/whl0137m08/models/
     note: |-
       MAST provides models made with glafic, Lenstool, WSLAP+ and LTM (Zitrin); all four are
-      described in [Welch et al. (2022)](ref:2022Natur.603..815W), the discovery paper of the
+      described in [Welch et al. (2022)](ref:2022Natur.603..815W), the discovery paper of
+      the
       lensed star Earendel.

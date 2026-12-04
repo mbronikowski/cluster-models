@@ -15,7 +15,7 @@ models:
   - title: 'VENUS: Allingham et al. (2026b)'
     program: venus
     refs: [arXiv:2611.33142]
-    data: [JWST, HST]
+    data: [JWST, HST, MUSE]
     software: AstroLensPy
     availability: upcoming
   - title: 'VENUS: Oguri et al. (2026)'
@@ -41,8 +41,10 @@ models:
   - title: 'CLASH: Zitrin et al. (2015)'
     program: clash
     refs: [2015ApJ...801...44Z]
-    data: [HST]
+    data: [HST, ground]
+    software: LTM
     availability: public
+    tags: [weak-lensing]
     links:
       - label: Lens models (MAST)
         url: https://archive.stsci.edu/missions/hlsp/clash/ms2137/models/
@@ -69,7 +71,7 @@ models:
     data: [HST, ground]
     software: other
     availability: unknown
-    tags: [multiple-models]
+    tags: [weak-lensing, multiple-models]
     note: Made with gravlens.
   - title: Mellier et al. (1993)
     refs: [1993ApJ...407...33M]

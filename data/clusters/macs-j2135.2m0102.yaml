@@ -17,6 +17,7 @@ z: 0.33
 models:
   - title: Zitrin & Broadhurst (2016)
     refs: [2016ApJ...833...25Z]
+    data: [HST]
     software: LTM
     availability: defunct
     note: |-

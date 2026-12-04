@@ -11,6 +11,8 @@ z: 0.588
 models:
   - title: Napier et al. (2023b)
     refs: [2023ApJ...959..134N]
+    data: [HST, MUSE]
+    software: Lenstool
     availability: unknown
     tags: [time-delay-cosmography]
     note: |-
@@ -18,15 +20,22 @@ models:
       [SDSS J2222+2745](cluster:sdss-j2222p2745) for a time-delay H0 measurement.
   - title: Acebron et al. (2022b)
     refs: [2022ApJ...926...86A]
+    data: [HST, MUSE]
+    software: Lenstool
     availability: unknown
     note: |-
       The paper also studies the [multiply imaged quasar](transient:sdss-j1029p2623-agn).
   - title: Oguri et al. (2013)
     refs: [2013MNRAS.429..482O]
+    data: [HST]
+    software: glafic
     availability: unknown
   - title: Oguri et al. (2012)
     refs: [2012MNRAS.420.3213O]
+    data: [ground]
+    software: glafic
     availability: unknown
+    tags: [weak-lensing]
   - title: Kratzer et al. (2011)
     refs: [2011ApJ...728L..18K]
     data: [ground]
@@ -36,7 +45,9 @@ models:
       adding a substructure of about 10^9 solar masses near image B to explain the flux anomaly.
   - title: Oguri et al. (2008)
     refs: [2008ApJ...676L...1O]
-    data: [ground]
+    data: [Keck, ground]
     availability: unknown
     tags: [parametric]
-    note: Mass models that include the newly found third quasar image (a naked-cusp configuration).
+    note: |-
+      Mass models that include the newly found third quasar image (a naked-cusp
+      configuration).

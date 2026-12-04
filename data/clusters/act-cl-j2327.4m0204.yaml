@@ -18,7 +18,12 @@ models:
     availability: unknown
   - title: Hoag et al. (2015)
     refs: [2015ApJ...813...37H]
+    data: [HST, Keck]
+    software: SWUnited
     availability: unknown
+    tags: [weak-lensing]
   - title: Sharon et al. (2015)
     refs: [2015ApJ...814...21S]
+    data: [HST, Gemini, ground]
+    software: Lenstool
     availability: unknown

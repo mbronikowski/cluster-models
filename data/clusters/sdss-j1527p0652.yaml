@@ -11,6 +11,7 @@ models:
     program: sgas
     refs: [2020ApJS..247...12S]
     data: [HST]
+    software: Lenstool
     availability: unavailable
     links:
       - label: Lens models (MAST SGAS page)

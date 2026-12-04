@@ -33,7 +33,7 @@ models:
       images; the authors call the subhalo detection tentative.
   - title: Lagattuta et al. (2023)
     refs: [2023MNRAS.522.1091L]
-    data: [HST, MUSE, Keck]
+    data: [HST, MUSE, Keck, ground]
     software: Lenstool
     availability: unknown
     note: |-

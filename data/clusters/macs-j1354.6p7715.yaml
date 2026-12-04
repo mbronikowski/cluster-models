@@ -15,5 +15,7 @@ z: 0.397
 models:
   - title: Smith et al. (2025b)
     refs: [2025RNAAS...9..300S]
+    data: [JWST, HST]
+    software: Lenstool
     availability: unknown
     note: First strong-lensing model of the cluster.
