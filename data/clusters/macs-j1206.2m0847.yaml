@@ -31,7 +31,7 @@ models:
     data: [HST, MUSE]
     software: Lenstool
     availability: unknown
-    tags: [multiple-models]
+    tags: [x-ray, kinematics, multiple-models]
     note: |-
       Two-, three- and four-clump parametric models that revisit the
       [Bergamini et al. (2019)](#bergamini-et-al-2019) model.
@@ -60,6 +60,7 @@ models:
     data: [HST, MUSE, ground]
     software: Lenstool
     availability: public
+    tags: [x-ray, kinematics]
     links:
       - label: Model download
         url: https://www.fe.infn.it/astro/lensing/M1206_Bergamini19/
@@ -69,6 +70,7 @@ models:
     refs: [2018ApJ...864...98B]
     data: [HST, MUSE, ground]
     availability: public
+    tags: [x-ray]
     links:
       - label: Model download
         url: https://www.fe.infn.it/astro/lensing/M1206_Bonamigo18/

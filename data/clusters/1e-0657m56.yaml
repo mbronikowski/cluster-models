@@ -36,6 +36,7 @@ models:
     data: [JWST, HST, MUSE]
     software: Lenstool
     availability: public
+    tags: [x-ray]
     links:
       - label: Model download (CANUCS)
         url: https://niriss.github.io/lensing.html
@@ -69,6 +70,7 @@ models:
     data: [HST, ground]
     software: Lenstool
     availability: unknown
+    tags: [x-ray]
     note: Includes the X-ray gas as a separate mass component.
   - title: Bradac et al. (2009)
     refs: [2009ApJ...706.1201B]

@@ -30,6 +30,7 @@ models:
     data: [JWST, HST, MUSE]
     software: Lenstool
     availability: unknown
+    tags: [x-ray]
     note: |-
       Lenstool model built on JWST/NIRCam imaging (GO 5594), HST and MUSE data, with 118
       spectroscopically confirmed images of 20 sources and 31 photometric images of 8 more.

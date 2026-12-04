@@ -19,5 +19,6 @@ models:
     data: [HST, MUSE]
     software: Lenstool
     availability: unknown
+    tags: [kinematics]
 notes: |-
   The galaxy cluster lenses the [Sunburst Arc](https://esahubble.org/images/heic1920a/).

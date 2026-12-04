@@ -22,6 +22,7 @@ models:
     data: [HST, MUSE]
     software: Lenstool
     availability: unknown
+    tags: [kinematics]
     note: |-
       The paper also studies the [multiply imaged quasar](transient:sdss-j2222p2745-agn).
   - title: Sharon et al. (2017)

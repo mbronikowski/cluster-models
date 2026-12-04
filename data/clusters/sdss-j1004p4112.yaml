@@ -35,6 +35,7 @@ models:
     refs: [2022ApJ...937...35F]
     software: glafic
     availability: unknown
+    tags: [kinematics]
   - title: Mohammed et al. (2015)
     refs: [2015PASJ...67...21M]
     software: GRALE

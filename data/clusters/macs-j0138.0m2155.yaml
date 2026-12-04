@@ -11,7 +11,7 @@ models:
     data: [JWST, HST, MUSE]
     software: other
     availability: unknown
-    tags: [time-delay-cosmography]
+    tags: [kinematics, time-delay-cosmography]
     note: |-
       Model made with the Gravity.jl code from 23 spectroscopically confirmed images of
       8 sources, used for a new H0 measurement with SN Requiem and SN Encore.
@@ -19,7 +19,7 @@ models:
     refs: [2026A&A...708A.291S]
     data: [JWST, HST, MUSE]
     availability: unknown
-    tags: [time-delay-cosmography, multiple-models]
+    tags: [kinematics, time-delay-cosmography, multiple-models]
     note: |-
       Seven modelling approaches with six codes, used with
       [Pierel et al. (2026)](ref:2026ApJ...998..219P) for a time-delay H0 measurement from
@@ -30,7 +30,7 @@ models:
     data: [JWST, HST, MUSE]
     software: GLEE
     availability: unknown
-    tags: [time-delay-cosmography, multiple-models]
+    tags: [kinematics, time-delay-cosmography, multiple-models]
     note: |-
       Seven GLEE mass models built for time-delay cosmography with
       [SN Encore](transient:sn-encore) and [SN Requiem](transient:sn-requiem), constrained
@@ -45,6 +45,7 @@ models:
     data: [JWST, HST, MUSE]
     software: Lenstool
     availability: unknown
+    tags: [kinematics]
   - title: Rodney et al. (2021)
     refs: [2021NatAs...5.1118R]
     data: [HST, MUSE]

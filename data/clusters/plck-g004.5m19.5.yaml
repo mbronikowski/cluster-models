@@ -44,5 +44,5 @@ models:
     data: [Gemini]
     software: Lenstool
     availability: unknown
-    tags: [preliminary]
+    tags: [x-ray, preliminary]
     note: Constrained by a single giant arc.

@@ -24,3 +24,4 @@ models:
     data: [HST]
     software: Lenstool
     availability: unknown
+    tags: [kinematics]

@@ -42,6 +42,7 @@ models:
     data: [HST, MUSE, Keck]
     software: Lenstool
     availability: on-request
+    tags: [kinematics]
     note: |-
       Strong-lensing model built around the cluster's radial arc(s), combined with the
       stellar velocity dispersion profile of the BCG to measure the inner slope of the
@@ -70,13 +71,13 @@ models:
     data: [HST, Keck, ground]
     software: Lenstool
     availability: unknown
-    tags: [weak-lensing]
+    tags: [weak-lensing, kinematics]
     note: Combined with weak lensing and stellar kinematics of the BCG.
   - title: Newman et al. (2011)
     refs: [2011ApJ...728L..39N]
     data: [HST, Keck, ground]
     availability: unknown
-    tags: [weak-lensing]
+    tags: [weak-lensing, x-ray, kinematics]
   - title: Richard et al. (2011)
     refs: [2011MNRAS.414L..31R]
     data: [HST, Keck]
@@ -98,6 +99,7 @@ models:
     data: [HST, Keck]
     software: Lenstool
     availability: unknown
+    tags: [kinematics]
     note: Combined with stellar kinematics of the BCG.
   - title: Smith et al. (2005)
     refs: [2005MNRAS.359..417S]

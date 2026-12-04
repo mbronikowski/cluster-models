@@ -60,6 +60,8 @@ tags:
   hybrid: Hybrid model; free-form large-scale mass plus member galaxies.
   light-traces-mass: Light-traces-mass model.
   weak-lensing: Includes weak-lensing constraints.
+  x-ray: X-ray data constrain the model or enter it as a mass component (e.g. a gas map).
+  kinematics: Measured velocity dispersions or stellar kinematics constrain the model.
   time-delay-cosmography: Used for time-delay cosmography (H0).
   preliminary: Preliminary, tentative or poorly constrained model.
   method-test: The cluster is a test case for a new method.

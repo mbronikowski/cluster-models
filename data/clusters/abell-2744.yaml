@@ -56,6 +56,7 @@ models:
     data: [JWST, HST, MUSE, ground]
     software: Lenstool
     availability: public
+    tags: [kinematics]
     links:
       - label: Model download
         url: https://www.fe.infn.it/astro/lensing/A2744_Bergamini23/
@@ -79,6 +80,7 @@ models:
     software: Lenstool
     availability: public
     status: superseded
+    tags: [kinematics]
     links:
       - label: Model download
         url: https://www.fe.infn.it/astro/lensing/A2744_Bergamini22/
