@@ -46,7 +46,6 @@ models:
     data: [JWST, HST]
     software: WSLAP+
     availability: public
-    tags: [free-form]
     links:
       - label: Model download (Zenodo)
         url: https://zenodo.org/records/17726321
@@ -127,7 +126,6 @@ models:
     data: [HST]
     software: WSLAP+
     availability: unknown
-    tags: [free-form]
   - title: 'CLASH: Zitrin et al. (2015)'
     program: clash
     refs: [2015ApJ...801...44Z]

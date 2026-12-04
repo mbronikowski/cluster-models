@@ -22,7 +22,7 @@ from markdown_it import MarkdownIt
 from . import ROOT
 from .catalogues import TYPE_LABELS, identify, search_keys
 from .coords import format_dec, format_ra, galactic_to_icrs, parse_dec, parse_ra, separation
-from .data import Database, strip_private
+from .data import METHOD_TAGS, Database, method_of_software, strip_private
 from .text import anchor_id
 
 ALADIN_JS = "https://aladin.cds.unistra.fr/AladinLite/api/v3/3.8.2/aladin.js"
@@ -241,7 +241,10 @@ class Site:
                 rec["availability"] = m.get("availability", "unknown")
                 rec["status"] = m.get("status", "current")
                 rec["program_obj"] = self.programs.get(m.get("program"))
-                rec["tag_desc"] = {t: voc.get("tags", {}).get(t, "") for t in m.get("tags", [])}
+                rec["method"] = method_of_software(db, m.get("software")) or ", ".join(
+                    t for t in m.get("tags", []) if t in METHOD_TAGS) or None
+                rec["tags"] = [t for t in m.get("tags", []) if t not in METHOD_TAGS]
+                rec["tag_desc"] = {t: voc.get("tags", {}).get(t, "") for t in rec["tags"]}
                 models.append(rec)
             for rec in models:
                 sb = rec.get("superseded_by")
@@ -442,13 +445,13 @@ class Site:
         buf = io.StringIO()
         w = csv.writer(buf, lineterminator="\n")
         w.writerow(["cluster", "cluster_slug", "title", "program", "refs", "data", "software",
-                    "availability", "status", "links", "note_urls"])
+                    "method", "availability", "status", "links", "note_urls"])
         for c in self.clusters:
             for m in c["models"]:
                 note_urls = re.findall(r"\]\(((?:https?|ftp)://[^)\s]+)\)", m.get("note", ""))
                 w.writerow([c["name"], c["slug"], m["title"], m.get("program", ""),
                             "; ".join(r["id"] for r in m["refs"]), "; ".join(m.get("data", [])),
-                            m.get("software", ""), m["availability"], m["status"],
+                            m.get("software", ""), m.get("method") or "", m["availability"], m["status"],
                             "; ".join(l["url"] for l in m.get("links", [])), "; ".join(note_urls)])
         self.write(d + "models.csv", buf.getvalue())
         self.write(d + "programs.json", json.dumps(self.db.programs, indent=1, ensure_ascii=False))

@@ -49,7 +49,7 @@ models:
     data: [JWST]
     software: MARS
     availability: unknown
-    tags: [free-form, weak-lensing]
+    tags: [weak-lensing]
   - title: 'GLASS-JWST: Bergamini et al. (2023c)'
     program: glass-jwst
     refs: [2023ApJ...952...84B]
@@ -94,7 +94,6 @@ models:
     refs: [2019MNRAS.488.3251S]
     software: GRALE
     availability: unknown
-    tags: [free-form]
   - title: Mahler et al. (2018)
     refs: [2018MNRAS.473..663M]
     data: [HST, MUSE]
@@ -151,7 +150,7 @@ models:
     data: [HST]
     software: SWUnited
     availability: unknown
-    tags: [free-form, weak-lensing]
+    tags: [weak-lensing]
   - title: Richard et al. (2014)
     refs: [2014MNRAS.444..268R]
     data: [HST]
@@ -176,7 +175,6 @@ models:
     data: [HST]
     software: WSLAP+
     availability: unknown
-    tags: [free-form]
   - title: Zitrin et al. (2014)
     refs: [2014ApJ...793L..12Z]
     data: [HST]

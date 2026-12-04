@@ -84,11 +84,11 @@
             {% if m.status == 'superseded' %}<span class="tag tag-superseded">Superseded</span>{% endif %}
           </div>
         </div>
-        {% if m.refs or m.program_obj or m.software or m.tags %}
+        {% if m.refs or m.program_obj or m.software or m.method or m.tags %}
         <p class="model-facts">
           {% if m.refs %}<span>Paper{{ 's' if m.refs | length > 1 }}: {{ ref_links(m.refs) }}</span>{% endif %}
           {% if m.program_obj %}<span>Program: <a href="{{ root }}programs/{{ m.program_obj.id }}.html">{{ m.program_obj.short }}</a></span>{% endif %}
-          {% if m.software %}<span>Software: {{ m.software }}</span>{% endif %}
+          {% if m.software %}<span>Software: {{ m.software }}{% if m.method %} ({{ m.method }}){% endif %}</span>{% elif m.method %}<span>Method: {{ m.method }}</span>{% endif %}
           {% if m.tags %}<span>Tags: {% for t in m.tags %}<span class="kw" title="{{ m.tag_desc[t] }}">{{ t | replace('-', ' ') }}</span>{% if not loop.last %}, {% endif %}{% endfor %}</span>{% endif %}
         </p>
         {% endif %}

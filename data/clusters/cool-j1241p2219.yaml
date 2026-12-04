@@ -11,7 +11,6 @@ models:
     data: [HST]
     software: Lenstool
     availability: unknown
-    tags: [parametric]
     note: |-
       HST-based model of the cluster lensing COOL J1241+2219, the brightest known lensed
       galaxy at z = 5.

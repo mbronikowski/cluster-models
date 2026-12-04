@@ -50,7 +50,6 @@ models:
     data: [HST]
     software: WSLAP+
     availability: unknown
-    tags: [free-form]
     note: Free-form WSLAP+ model using the RELICS imaging and new multiple-image candidates.
   - title: Okabe et al. (2020)
     refs: [2020MNRAS.496.2591O]

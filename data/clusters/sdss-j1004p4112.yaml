@@ -45,7 +45,6 @@ models:
     refs: [2009MNRAS.397..341L]
     software: GRALE
     availability: unknown
-    tags: [free-form]
   - title: Kawano & Oguri (2006)
     refs: [2006PASJ...58..271K]
     availability: unknown

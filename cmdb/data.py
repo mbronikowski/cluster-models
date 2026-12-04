@@ -77,3 +77,11 @@ def strip_private(rec):
     if isinstance(rec, list):
         return [strip_private(v) for v in rec]
     return rec
+
+
+METHOD_TAGS = ("parametric", "free-form", "hybrid", "light-traces-mass")
+
+
+def method_of_software(db, software):
+    """The modelling method implied by a code (data/vocabulary.yaml software_method), or None."""
+    return ((db.vocabulary or {}).get("software_method") or {}).get(software or "")

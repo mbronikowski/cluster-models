@@ -37,10 +37,28 @@ software:
   SWUnited: Combined strong- and weak-lensing grid reconstruction (Bradac et al.)
   other: Other or custom code (say which in the note)
 
+# Modelling method implied by each code. The page shows it next to the software, so
+# models with one of these codes do not carry a method tag. Codes not listed here
+# (lenstronomy, other) or models without software take an explicit method tag.
+software_method:
+  GRALE: free-form
+  Lenstool: parametric
+  glafic: parametric
+  LTM: light-traces-mass
+  WSLAP+: hybrid
+  GLEE: parametric
+  MARS: free-form
+  AstroLensPy: parametric
+  Zitrin-analytic: parametric
+  SWUnited: free-form
+
+# Method tags (only where software_method gives no method):
+#   free-form, parametric, hybrid, light-traces-mass
 tags:
   free-form: Free-form (non-parametric) reconstruction.
   parametric: Parametric model.
-  hybrid: Hybrid parametric/free-form model.
+  hybrid: Hybrid model; free-form large-scale mass plus member galaxies.
+  light-traces-mass: Light-traces-mass model.
   weak-lensing: Includes weak-lensing constraints.
   time-delay-cosmography: Used for time-delay cosmography (H0).
   preliminary: Preliminary, tentative or poorly constrained model.

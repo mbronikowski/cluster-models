@@ -13,7 +13,6 @@ models:
     data: [HST, Keck]
     software: Lenstool
     availability: unknown
-    tags: [parametric]
 
 notes: |-
   Position: BCG, from redMaPPer (RM J083416.3+452420.0).

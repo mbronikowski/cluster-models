@@ -96,12 +96,12 @@ models:
   - title: Bergamini et al. (2023)   # required; also the #anchor on the page
     program: glass-jwst               # optional program id (must also be in `programs`)
     refs: [2023ApJ...952...84B]       # ADS/SciX bibcode, arXiv:NNNN.NNNNN or doi:10....
-    data: [JWST, HST, MUSE]           # facilities, from vocabulary.yaml
-    software: Lenstool                # optional, from vocabulary.yaml
+    data: [JWST, HST, MUSE]           # facilities, from vocabulary.yaml (see below)
+    software: Lenstool                # from vocabulary.yaml; also sets the method
     availability: public              # public | on-request | upcoming | defunct | unavailable | unknown
     status: superseded                # optional; default current
     superseded_by: 2023ApJ...952...84B   # optional: a reference or title on the same page
-    tags: [parametric]                # optional, from vocabulary.yaml
+    tags: [weak-lensing]              # optional, from vocabulary.yaml
     links:                            # download links, shown as buttons
       - label: Model download
         url: https://...
@@ -111,13 +111,32 @@ models:
 
 Order the list as you want it shown (the site keeps the file order).
 
-The page already shows the title, the paper, availability, data, software and tags, so
+**`data`** lists every facility whose observations went into the model: the imaging
+used to find the multiple images, the spectroscopy that gives their redshifts (also
+when the redshifts come from an earlier paper) and the data used to select cluster
+members. List them all, HST included; an empty list means the paper has not been
+checked yet, not that no data were used.
+
+**`software`** names the code. `software_method` in `data/vocabulary.yaml` gives the
+modelling method each code implies (Lenstool: parametric, WSLAP+: hybrid, ...), and the
+page shows it next to the code. Add a method tag (`parametric`, `free-form`, `hybrid`,
+`light-traces-mass`) only when the code is `other`, `lenstronomy` or unknown; the check
+rejects a method tag that repeats or contradicts the code. A model entry that presents
+models made with different methods takes `multiple-models` and may carry several method
+tags.
+
+The other tags record what is unusual about a model: `weak-lensing` (weak-lensing
+constraints are included), `time-delay-cosmography`, `preliminary`, `method-test` and
+`multiple-models`.
+
+The page already shows the title, the paper, availability, data, software, method and tags, so
 the note should only say what is specific to the model (what it is fitted to, which model
-it revises, caveats such as "pre-JWST" or "superseded"). Don't open with "X created a
+it revises, caveats such as "pre-JWST"). Don't open with "X created a
 lens model of the cluster", and put download pages in `links` rather than in the note,
 labelled "Model download" (or e.g. "Model download (Zenodo)"); a general page worth
 visiting goes in `links` too, labelled "See also: ...". Leave out "shared on request"
-when `availability: on-request` already says it.
+when `availability: on-request` already says it, and "superseded by ..." when
+`superseded_by` already says it.
 
 References are written as ADS/SciX bibcodes, `arXiv:` identifiers or `doi:`
 identifiers, never as URLs, so links can follow ADS/SciX changes in one place.

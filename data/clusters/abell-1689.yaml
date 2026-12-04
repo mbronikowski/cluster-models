@@ -34,7 +34,6 @@ models:
     refs: [2023MNRAS.525.2519G]
     software: GRALE
     availability: on-request
-    tags: [free-form]
   - title: Bina et al. (2016)
     refs: [2016A&A...590A..14B]
     data: [HST, MUSE]
@@ -46,7 +45,7 @@ models:
     refs: [2015MNRAS.446..683D]
     software: WSLAP+
     availability: unknown
-    tags: [free-form, weak-lensing]
+    tags: [weak-lensing]
   - title: Mohammed et al. (2014)
     refs: [2014MNRAS.439.2651M]
     availability: unknown

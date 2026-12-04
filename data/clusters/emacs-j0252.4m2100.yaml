@@ -14,7 +14,6 @@ models:
     data: [HST, Keck]
     software: Lenstool
     availability: unknown
-    tags: [parametric]
   - title: Ebeling et al. (2021)
     refs: [2021MNRAS.508.3663E]
     availability: unknown

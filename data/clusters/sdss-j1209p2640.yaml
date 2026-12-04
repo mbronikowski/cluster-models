@@ -14,7 +14,6 @@ models:
     data: [HST, Keck]
     software: Lenstool
     availability: unknown
-    tags: [parametric]
   - title: 'SGAS: Sharon et al. (2020)'
     program: sgas
     refs: [2020ApJS..247...12S]

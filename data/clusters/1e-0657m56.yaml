@@ -50,7 +50,7 @@ models:
     data: [JWST]
     software: MARS
     availability: unknown
-    tags: [free-form, weak-lensing]
+    tags: [weak-lensing]
     links:
       - label: 'See also: multiple-image catalogue (Zenodo)'
         url: https://doi.org/10.5281/zenodo.15208501
@@ -73,10 +73,10 @@ models:
     data: [HST, ground]
     software: SWUnited
     availability: unknown
-    tags: [free-form, weak-lensing]
+    tags: [weak-lensing]
   - title: Bradac et al. (2006)
     refs: [2006ApJ...652..937B]
     data: [HST, ground]
     software: SWUnited
     availability: unknown
-    tags: [free-form, weak-lensing]
+    tags: [weak-lensing]
