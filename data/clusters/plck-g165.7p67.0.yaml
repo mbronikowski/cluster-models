@@ -4,7 +4,7 @@ name: PLCK G165.7+67.0
 ra: "11:27:14.50"
 dec: "+42:28:25.0"
 z: 0.351
-programs: [venus]
+programs: [pearls, venus, sn-echoes]
 
 models:
   - title: 'VENUS: Allingham et al. (2026b)'
@@ -25,6 +25,15 @@ models:
     availability: unknown
     tags: [multiple-models, time-delay-cosmography]
     note: Several independent models used to measure H0 from [SN H0pe](transient:sn-h0pe).
+  - title: Kamieneski et al. (2024b)
+    refs: [2024ApJ...973...25K]
+    data: [JWST, Gemini, ground]
+    software: Lenstool
+    availability: unknown
+    note: |-
+      Built around the pair of z = 2.2 dusty star-forming galaxies (Arcs 1 and 3); further
+      details of this model are in the appendix of
+      [Pascale et al. (2025)](#pascale-et-al-2025).
   - title: Frye et al. (2024)
     refs: [2024ApJ...961..171F]
     data: [JWST, HST, ground]
@@ -45,3 +54,12 @@ models:
     note: |-
       The paper calls this cluster PLCK G165.7+49.0, but its coordinates place it at
       G165.7+67.0; the lensed galaxy is the GEMS arc known as the Emerald.
+
+observations:
+  - facility: JWST
+    instrument: NIRCam
+    mode: imaging
+    filters: [F090W, F150W, F200W, F277W, F356W, F444W]
+    program: sn-echoes
+    proposal: JWST GO 9811
+    note: One new epoch, extending the earlier PEARLS and follow-up epochs.

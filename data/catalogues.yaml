@@ -283,6 +283,15 @@
   patterns:
     - {regex: '^NSCS J(?P<ra>\d{6})(?P<dec>[+-]\d{6})$', frame: icrs, example: NSCS J003706+090916}
 
+- id: passages
+  label: PJ
+  name: PASSAGES lensed dusty star-forming galaxy (names the lensed background source, used for its field)
+  type: source
+  ref: PASSAGES sample, Berman et al. (2022)
+  tolerance: 1
+  patterns:
+    - {regex: '^PJ(?P<ra>\d{4})(?P<dec>[+-]\d{2}(?:\d{2})?)$', frame: icrs, example: PJ0846+15}
+
 - id: plck
   label: PLCK
   name: Planck cluster, generic Galactic-coordinate name used in follow-up papers

@@ -1,0 +1,35 @@
+# One file per cluster. Field reference: docs/data-format.md
+
+name: PJ1449+22
+designations:
+  - PJ1449+2238
+ra: "14:49:58.83"
+dec: "+22:38:34.7"
+z: 0.4
+programs: [sn-echoes]
+
+models:
+  - title: Kamieneski et al. (2024a)
+    refs: [2024ApJ...961....2K]
+    data: [HST, ALMA, Gemini, ground]
+    software: Lenstool
+    availability: unknown
+    note: |-
+      A cluster-scale NFW halo plus the group of elliptical galaxies inside the arc and a
+      perturber at its northern end, constrained by ALMA, VLA and HST images of the lensed
+      source at z = 2.153.
+
+observations:
+  - facility: JWST
+    instrument: NIRCam
+    mode: imaging
+    filters: [F090W, F150W, F200W, F277W, F356W, F444W]
+    program: sn-echoes
+    proposal: JWST GO 9811
+    note: Three epochs.
+
+notes: |-
+  A group-scale lens of the PASSAGES source PJ1449+22. No cluster catalogue lists the lens, so
+  the field carries the name of the lensed source. The position is the centre of the halo in
+  the [Kamieneski et al. (2024a)](ref:2024ApJ...961....2K) model, and the redshift is a
+  preliminary photometric estimate.

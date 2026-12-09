@@ -607,6 +607,10 @@
   label: Ebeling, Qi & Richard (2017)
   title: Fully stripped? The dynamics of dark and luminous matter in the massive cluster collision MACSJ0553.4-3342
   doi: 10.1093/mnras/stx1636
+2017ApJ...843L..22D:
+  label: Díaz-Sánchez et al. (2017)
+  title: Discovery of a Lensed Ultrabright Submillimeter Galaxy at z = 2.0439
+  doi: 10.3847/2041-8213/aa79ef
 2018A&A...612A..17W:
   label: Wagner et al. (2018)
   title: Model-independent and model-based local lensing properties of CL0024+1654 from multiply imaged galaxies
@@ -875,6 +879,10 @@
   label: Rodney et al. (2021)
   title: A gravitationally lensed supernova with an observable two-decade time delay
   doi: 10.1038/s41550-021-01450-9
+2021ApJ...908...95H:
+  label: Harrington et al. (2021)
+  title: Turbulent Gas in Lensed Planck-selected Starbursts at z ~ 1-3.5
+  doi: 10.3847/1538-4357/abcc01
 2022A&A...664A..90L:
   label: Limousin et al. (2022)
   title: 'Dark matter in galaxy clusters: Parametric strong-lensing approach'
@@ -1153,6 +1161,18 @@
   label: Adamo et al. (2024)
   title: Bound star clusters observed in a lensed galaxy 460 Myr after the Big Bang
   doi: 10.1038/s41586-024-07703-7
+2024ApJ...961....2K:
+  label: Kamieneski et al. (2024a)
+  title: 'PASSAGES: The Wide-ranging, Extreme Intrinsic Properties of Planck-selected, Lensed Dusty Star-forming Galaxies'
+  doi: 10.3847/1538-4357/acf930
+2024ApJ...973...25K:
+  label: Kamieneski et al. (2024b)
+  title: 'Birds of a Feather: Resolving Stellar Mass Assembly with JWST/NIRCam in a Pair of Kindred z ~ 2 Dusty Star-forming Galaxies Lensed by the PLCK G165.7+67.0 Cluster'
+  doi: 10.3847/1538-4357/ad5d59
+doi:10.1093/mnras/stad3827:
+  label: Wang et al. (2024)
+  title: X-ray detection of the most extreme star-forming galaxies at the cosmic noon via strong lensing
+  doi: 10.1093/mnras/stad3827
 2025A&A...693A..33L:
   label: Limousin et al. (2025a)
   title: 'Mass and light in galaxy clusters: The case of Abell 370'
@@ -1241,6 +1261,10 @@
   label: Smith et al. (2025b)
   title: A Strong Gravitational Lensing Model of PSZ2 G118.46+39.32
   doi: 10.3847/2515-5172/ae1c45
+2025ApJ...995..219F:
+  label: Foo et al. (2025)
+  title: 'PASSAGES: The Discovery of a Strongly Lensed Protocluster Core Candidate at Cosmic Noon'
+  doi: 10.3847/1538-4357/adf4d5
 2026A&A...705A.173M:
   label: Messa et al. (2026)
   title: 'JWST spectroscopic confirmation of the Cosmic Gems arc at z = 9.625: Insights into the small-scale structure of a post-burst system'
@@ -1371,3 +1395,7 @@ doi:10.33232/001c.127612:
   label: Mistele & Durakovic (2024)
   title: A new non-parametric method to infer galaxy cluster masses from weak lensing
   doi: 10.33232/001c.127612
+2026ApJ..1000..235K:
+  label: Kamieneski et al. (2026)
+  title: Forecasting the Observable Rates of Gravitationally Lensed Supernovae for the PASSAGES Dusty Starbursts
+  doi: 10.3847/1538-4357/ae459e
