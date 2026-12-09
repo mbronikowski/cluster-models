@@ -1,0 +1,20 @@
+# One file per cluster. Field reference: docs/data-format.md
+
+name: SL2S J10021+0211
+common_names: [COSMOS 0211+1139]
+ra: "10:02:11.22"
+dec: "+02:11:39.5"
+z: 0.801
+scale: group
+
+models:
+  - title: Verdugo et al. (2014)
+    refs: [2014A&A...571A..65V]
+    data: [HST, ground]
+    software: Lenstool
+    availability: unknown
+    note: Single isothermal ellipsoid for the group mass.
+
+notes: |-
+  Position: the SARCS catalogue position (More et al. 2012). The redshift (0.801) is
+  photometric.

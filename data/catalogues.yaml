@@ -158,11 +158,12 @@
 
 - id: des
   label: DES
-  name: Dark Energy Survey object designation
-  type: galaxy
-  tolerance: 0.5
+  name: Dark Energy Survey designation (lens-system names Jhhmm+ddmm; full-precision object names)
+  type: lens
+  tolerance: 1
   patterns:
-    - {regex: '^DES J(?P<ra>\d{6}\.\d{2})(?P<dec>[+-]\d{6}\.\d)$', frame: icrs, example: DES J060356.50-355805.7}
+    - {regex: '^DES J(?P<ra>\d{4})(?P<dec>[+-]\d{4})$', frame: icrs, example: DES J0248-3955}
+    - {regex: '^DES J(?P<ra>\d{6}\.\d{2})(?P<dec>[+-]\d{6}\.\d)$', frame: icrs, type: galaxy, tolerance: 0.5, example: DES J060356.50-355805.7}
 
 - id: desi
   label: DESI
@@ -206,6 +207,15 @@
   tolerance: 1
   patterns:
     - {regex: '^GMBCG J(?P<ra>\d{3}\.\d{5})(?P<dec>[+-]\d{2}\.\d{5})$', frame: icrs-deg, example: GMBCG J145.22376+07.74037}
+
+- id: hers
+  label: HerS
+  name: Herschel Stripe 82 Survey lensed source
+  type: source
+  ref: Nayyeri et al. (2016)
+  tolerance: 1
+  patterns:
+    - {regex: '^HerS-[1-9]\d*$', frame: none, example: HerS-3}
 
 - id: izw
   label: I Zw
@@ -468,6 +478,16 @@
   tolerance: 6
   patterns:
     - {regex: '^SDSS \+(?P<ra>\d{3}\.\d)(?P<dec>[+-]\d{2}\.\d)\+\d\.\d{2}$', frame: icrs-deg, example: SDSS +139.5+51.7+0.24}
+
+- id: sl2s
+  label: SL2S
+  name: CFHTLS Strong Lensing Legacy Survey lens designation
+  type: lens
+  ref: Cabanac et al. (2007); More et al. (2012)
+  tolerance: 1
+  patterns:
+    # The fifth RA digit counts tens of seconds (J02140 = 02:14:0x), so only HHMM is decoded.
+    - {regex: '^SL2S J(?P<ra>\d{4})\d(?P<dec>[+-]\d{4})$', frame: icrs, example: SL2S J02140-0535}
 
 - id: smacs
   label: SMACS

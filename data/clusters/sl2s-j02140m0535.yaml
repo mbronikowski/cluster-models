@@ -1,0 +1,42 @@
+# One file per cluster. Field reference: docs/data-format.md
+
+name: SL2S J02140-0535
+aka: [SL2S J02140-0532]
+ra: "02:14:08.03"
+dec: "-05:35:32.6"
+z: 0.444
+scale: group
+
+models:
+  - title: Verdugo et al. (2016)
+    refs: [2016A&A...595A..30V]
+    data: [HST, ground]
+    software: Lenstool
+    availability: unknown
+    tags: [kinematics]
+    note: |-
+      Strong lensing combined with the dynamics of group members (MAMPOSSt within Lenstool);
+      single NFW group halo.
+  - title: Verdugo et al. (2011)
+    refs: [2011A&A...527A.124V]
+    data: [HST, Keck, ground]
+    software: Lenstool
+    availability: unknown
+    note: |-
+      Unimodal NFW group halo plus galaxy-scale haloes; compared with the dynamics of the
+      group members.
+  - title: Limousin et al. (2009)
+    refs: [2009A&A...502..445L]
+    data: [HST, ground]
+    software: Lenstool
+    availability: unknown
+    note: |-
+      Single isothermal ellipsoid for the group mass, fitted to the arc in CFHTLS and HST
+      snapshot imaging.
+
+notes: |-
+  Position: the main group galaxy, from [Limousin et al. (2009)](ref:2009A&A...502..445L),
+  who write the name as SL2S J02140-0532; its declination digits do not match the position,
+  so it is exempt from the position check.
+
+ignore_position_check: [SL2S J02140-0532]

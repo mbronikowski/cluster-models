@@ -4,6 +4,7 @@ name: SDSS J0004-0103
 ra: "00:04:52"
 dec: "-01:03:15.80"
 z: 0.514
+scale: group
 programs: [sgas]
 
 models:

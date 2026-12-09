@@ -1,0 +1,20 @@
+# One file per cluster. Field reference: docs/data-format.md
+
+name: COOL J1323+0343
+designations:
+  - WHL J132304.5+034319
+  - DESI-200.7678+03.7216
+ra: "13:23:04.54"
+dec: "+03:43:18.6"
+z: 0.353
+
+models:
+  - title: Sukay et al. (2022)
+    refs: [2022ApJ...940...42S]
+    data: [ground]
+    software: Lenstool
+    availability: unknown
+    note: Ground-based model of the cluster lensing a bright early-type galaxy at z = 1.02.
+
+notes: |-
+  Position: the BCG.

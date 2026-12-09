@@ -1,9 +1,13 @@
 # One file per cluster. Field reference: docs/data-format.md
 
 name: SDSS J1038+4849
+common_names: [Cheshire Cat]
+designations:
+  - CSWA 2
 ra: "10:38:43"
 dec: "+48:49:18.73"
 z: 0.4308
+scale: group
 programs: [sgas]
 
 models:
@@ -16,3 +20,13 @@ models:
     links:
       - label: Lens models (MAST SGAS page)
         url: https://archive.stsci.edu/hlsp/sgas
+  - title: Belokurov et al. (2009)
+    refs: [2009MNRAS.392..104B]
+    data: [ground]
+    software: PixeLens
+    availability: unknown
+    note: Discovery paper; free-form model of the two central ellipticals from ground-based imaging.
+
+notes: |-
+  Group scale: [Irwin et al. (2015)](ref:2015ApJ...806..268I) describe the system as a fossil
+  group in formation.

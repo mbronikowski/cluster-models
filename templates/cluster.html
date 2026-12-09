@@ -23,6 +23,7 @@
         <div><dt>Right ascension</dt><dd><span class="coord">{{ c.ra }}</span> <span class="muted">({{ '%.5f' | format(c.ra_deg) }}&deg;)</span></dd></div>
         <div><dt>Declination</dt><dd><span class="coord">{{ c.dec }}</span> <span class="muted">({{ '%.5f' | format(c.dec_deg) }}&deg;)</span></dd></div>
         <div><dt>Redshift</dt><dd class="num">{{ c.z }}</dd></div>
+        {% if c.scale == 'group' %}<div><dt>Lens scale</dt><dd>Galaxy group <span class="muted">(group-scale lens)</span></dd></div>{% endif %}
         <div><dt>Position</dt><dd>
           <button type="button" class="button-quiet copy" data-copy="{{ c.ra }} {{ c.dec }}">Copy coordinates</button>
         </dd></div>

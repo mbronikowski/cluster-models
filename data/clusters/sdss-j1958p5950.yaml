@@ -1,0 +1,25 @@
+# One file per cluster. Field reference: docs/data-format.md
+
+name: SDSS J1958+5950
+aka: [CSWA 128]
+designations:
+  - WHL J195835.3+595059
+ra: "19:58:35.29"
+dec: "+59:50:58.3"
+z: 0.214
+scale: group
+
+models:
+  - title: Sharma et al. (2018)
+    refs: [2018MNRAS.481.1427S]
+    data: [Keck, ground]
+    software: Lenstool
+    availability: unknown
+    note: |-
+      Single dPIE group halo plus member galaxies, built on Keck/NIRC2 adaptive-optics
+      imaging. [Sharma et al. (2021)](ref:2021MNRAS.505L...1S) use it for a pixelated source
+      reconstruction.
+
+notes: |-
+  Position: the brightest group galaxy. The redshift is the spectroscopic one used in the
+  papers; NED lists 0.2476.

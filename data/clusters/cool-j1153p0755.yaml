@@ -1,0 +1,23 @@
+# One file per cluster. Field reference: docs/data-format.md
+
+name: COOL J1153+0755
+designations:
+  - WHL J115319.3+075557
+ra: "11:53:19.26"
+dec: "+07:55:56.0"
+z: 0.4301
+
+models:
+  - title: Solhaug et al. (2026)
+    refs: [arXiv:2605.13514]
+    data: [JWST, HST, ground]
+    software: Lenstool
+    availability: unknown
+    tags: [preliminary]
+    note: |-
+      Wide-separation lens of two quasars (z = 1.52 and 1.94), each in four images, and five
+      other lensed galaxies. The ground-based model is updated with HST and JWST imaging in
+      the last section.
+
+notes: |-
+  Position: the BCG.

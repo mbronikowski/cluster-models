@@ -1,0 +1,21 @@
+# One file per cluster. Field reference: docs/data-format.md
+
+name: DES J0248-3955
+ra: "02:48:09.54"
+dec: "-39:55:48.4"
+z: 0.67
+scale: group
+
+models:
+  - title: Urcelay et al. (2025)
+    refs: [2025A&A...694A..35U]
+    data: [ground]
+    software: GIGA-Lens
+    availability: unknown
+    note: |-
+      Single isothermal ellipsoid for the compact group plus five member galaxies and
+      external shear; DESI Legacy Survey imaging and X-shooter spectroscopy.
+
+notes: |-
+  Position: the brightest group galaxy, from
+  [Urcelay et al. (2025)](ref:2025A&A...694A..35U). The redshift (0.67) is photometric.

@@ -4,6 +4,7 @@ name: SDSS J1723+3411
 ra: "17:23:36.50"
 dec: "+34:11:55.90"
 z: 0.4423
+scale: group
 programs: [sgas, templates]
 
 models:

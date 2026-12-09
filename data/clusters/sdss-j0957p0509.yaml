@@ -4,6 +4,7 @@ name: SDSS J0957+0509
 ra: "09:57:39"
 dec: "+05:09:31.80"
 z: 0.4482
+scale: group
 programs: [sgas]
 
 models:

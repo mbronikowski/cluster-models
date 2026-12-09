@@ -1,0 +1,24 @@
+# One file per cluster. Field reference: docs/data-format.md
+
+name: HerS-3
+ra: "01:27:54.23"
+dec: "+00:49:39.1"
+z: 1.0
+scale: group
+
+models:
+  - title: Cox et al. (2025)
+    refs: [2025ApJ...991...53C]
+    data: [ALMA, HST, ground]
+    software: lensmodel
+    availability: unknown
+    tags: [multiple-models]
+    note: |-
+      Four group galaxies plus a dark-matter halo (cored isothermal or NFW) needed to
+      reproduce the five-image Einstein cross of a z = 3.06 dusty galaxy in ALMA and NOEMA
+      data.
+
+notes: |-
+  HerS-3 is the lensed source. Position: the lens galaxy G1, from
+  [Cox et al. (2025)](ref:2025ApJ...991...53C). The lens redshift (about 1.0) is
+  photometric.

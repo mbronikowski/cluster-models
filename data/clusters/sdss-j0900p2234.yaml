@@ -1,0 +1,27 @@
+# One file per cluster. Field reference: docs/data-format.md
+
+name: SDSS J0900+2234
+aka: [CSWA 19]
+ra: "09:00:02.79"
+dec: "+22:34:03.6"
+z: 0.488
+scale: group
+
+models:
+  - title: Ding et al. (2025)
+    refs: [doi:10.1088/1674-4527/add0a0]
+    data: [HST, ground]
+    software: PyAutoLens
+    availability: unknown
+    note: |-
+      Main group halo and 16 red-sequence members, all dPIE, plus external shear; pixelized
+      source reconstruction.
+  - title: Leethochawalit et al. (2016)
+    refs: [2016ApJ...820...84L]
+    data: [HST, Keck]
+    software: LTM
+    availability: unknown
+    note: Used to map Keck/OSIRIS spectroscopy of the lensed galaxy to the source plane.
+
+notes: |-
+  Position: the brightest group galaxy.

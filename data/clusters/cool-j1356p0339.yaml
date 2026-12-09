@@ -1,0 +1,19 @@
+# One file per cluster. Field reference: docs/data-format.md
+
+name: COOL J1356+0339
+designations:
+  - WHL J135622.7+033908
+ra: "13:56:22.69"
+dec: "+03:39:08.1"
+z: 0.262
+
+models:
+  - title: Zhang et al. (2023)
+    refs: [2023ApJ...950...58Z]
+    data: [ground]
+    software: Lenstool
+    availability: unknown
+    note: Ground-based (HSC) model with two image families at z = 3.75 and z = 2.17.
+
+notes: |-
+  Position: the BCG, from [Zhang et al. (2023)](ref:2023ApJ...950...58Z).

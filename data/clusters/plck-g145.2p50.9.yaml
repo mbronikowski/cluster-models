@@ -8,7 +8,7 @@ dec: "+60:51:47"
 z: 0.837
 
 models:
-  - title: Wang et al. (2024)
+  - title: Wang et al. (2024a)
     refs: ['doi:10.1093/mnras/stad3827']
     data: [HST, ground]
     software: LTM
@@ -27,5 +27,5 @@ notes: |-
   A galaxy group at z = 0.837 lensing the PASSAGES source PJ1053+60 (z = 3.549) into a
   near-complete Einstein ring about 11" across; Einstein radius about 6". The name is the
   Planck name of the lensed source, as in the literature. The position is the centroid of the
-  lensed ring from [Wang et al. (2024)](ref:doi:10.1093/mnras/stad3827), a stand-in for the
+  lensed ring from [Wang et al. (2024a)](ref:doi:10.1093/mnras/stad3827), a stand-in for the
   lens centre.

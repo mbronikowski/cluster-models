@@ -4,6 +4,7 @@ name: SDSS J0909+4449
 ra: "09:09:45.81"
 dec: "+44:50:00.67"
 z: 0.9
+scale: group
 
 models:
   - title: Shu et al. (2018)

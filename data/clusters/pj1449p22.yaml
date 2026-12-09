@@ -6,6 +6,7 @@ designations:
 ra: "14:49:58.83"
 dec: "+22:38:34.7"
 z: 0.4
+scale: group
 programs: [sn-echoes]
 
 models:

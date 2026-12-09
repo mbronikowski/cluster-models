@@ -60,6 +60,7 @@
           <label><input type="checkbox" id="pub" name="pub"> Public model</label>
           <label><input type="checkbox" id="jw" name="jw"> JWST-based model</label>
           <label><input type="checkbox" id="tr" name="tr"> Lensed transient</label>
+          <label title="Include galaxy groups (group-scale lenses)"><input type="checkbox" id="grp" name="grp" checked> Show groups</label>
         </fieldset>
       </div>
     </details>
@@ -112,6 +113,7 @@
           <th scope="row" class="col-name">
             <a href="clusters/{{ c.slug }}.html">{{ c.name }}</a>
             {% set alt = c.common_names + c.aka %}
+            {% if c.scale == 'group' %} <span class="tag tag-group" title="Group-scale lens">group</span>{% endif %}
             {% if alt %}<span class="alt">{{ alt[:2] | join(', ') }}</span>{% endif %}
           </th>
           <td class="col-sep num" hidden></td>
