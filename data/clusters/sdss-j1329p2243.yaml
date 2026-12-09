@@ -19,3 +19,11 @@ models:
     note: |-
       The cluster's lensing properties were previously studied by
       [Oguri et al. (2012)](ref:2012MNRAS.420.3213O).
+  - title: Díaz-Sánchez et al. (2017)
+    refs: [2017ApJ...843L..22D]
+    data: [HST, Gemini, ground]
+    software: Lenstool
+    availability: unknown
+    note: |-
+      Constrained by six multiple-image families; the lensed submillimetre galaxy is the
+      Cosmic Eyebrow at z = 2.0439.

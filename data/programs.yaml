@@ -145,6 +145,21 @@
     [MACS J1347.5-1144](cluster:macs-j1347.5m1144) and [Abell 1835](cluster:abell-1835)
     is still scheduled.
 
+- id: sn-echoes
+  name: SuperNovae Embedded in Cluster-lensed, Hyper-luminous Overdensities of Extreme Starbursts
+  short: SN-ECHOES
+  kind: survey
+  facilities: [JWST]
+  proposal: JWST GO 9811 (Cycle 5)
+  url: https://www.stsci.edu/jwst-program-info/program/?program=9811
+  overview: 2026ApJ..1000..235K
+  note: |-
+    Three-epoch NIRCam monitoring (F090W to F444W) of five cluster-lensed PASSAGES starbursts
+    for lensed supernovae, with disruptive and non-disruptive NIRCam ToO follow-up; the
+    overview paper is the rate forecast behind the program. Fields: PJ0846+15, PLCK
+    G165.7+67.0 (one new epoch), PJ1449+22, PJ0748+59 and PJ1322+09. The last two are not in
+    the catalogue because no lens model of them has been published yet.
+
 - id: templates
   name: Targeting Extremely Magnified Panchromatic Lensed Arcs and their Extended Star formation
   short: TEMPLATES

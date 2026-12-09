@@ -1,0 +1,40 @@
+# One file per cluster. Field reference: docs/data-format.md
+
+name: PJ0846+15
+designations:
+  - PJ0846+1505
+ra: "08:46:50.16"
+dec: "+15:05:47.3"
+z: 0.766
+programs: [sn-echoes]
+
+models:
+  - title: Foo et al. (2025)
+    refs: [2025ApJ...995..219F]
+    data: [HST, MUSE, ALMA, Gemini, ground]
+    software: glafic
+    availability: unknown
+    note: |-
+      Multi-plane model that includes a foreground elliptical at z = 0.357 projected near
+      the cluster core; the cluster halo is centred on the tentative brightest cluster galaxy,
+      a radio wide-angle-tail host. An LTM model helped identify the multiple images.
+
+observations:
+  - facility: JWST
+    instrument: NIRCam
+    mode: imaging
+    filters: [F090W, F150W, F200W, F277W, F356W, F444W]
+    program: sn-echoes
+    proposal: JWST GO 9811
+    note: Three epochs.
+
+notes: |-
+  A cluster at z = 0.77 lensing a core of at least 11 dusty star-forming galaxies at
+  z = 2.67, the PASSAGES source PJ0846+15. No cluster catalogue lists this lens (the nearest
+  catalogued clusters, WH J084654.1+150257 at the same redshift and MOO J0846+1504, are more
+  than 3' away), so the field carries the name of the lensed source. The position is
+  temporary: it is the Planck/WISE position of the lensed source from
+  [Harrington et al. (2021)](ref:2021ApJ...908...95H), which lies within 2" of the median
+  position of the nine spectroscopic cluster members of
+  [Foo et al. (2025)](ref:2025ApJ...995..219F); the brightest cluster galaxy has no published
+  coordinates yet.

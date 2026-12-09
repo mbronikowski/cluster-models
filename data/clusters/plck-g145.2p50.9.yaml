@@ -1,0 +1,31 @@
+# One file per cluster. Field reference: docs/data-format.md
+
+name: PLCK G145.2+50.9
+designations:
+  - PSZ2 G145.25+50.84
+ra: "10:53:22.6"
+dec: "+60:51:47"
+z: 0.837
+
+models:
+  - title: Wang et al. (2024)
+    refs: ['doi:10.1093/mnras/stad3827']
+    data: [HST, ground]
+    software: LTM
+    availability: unknown
+    note: |-
+      Model of the foreground galaxy group, constrained by the SMA images of the lensed
+      source PJ1053+60 (z = 3.549) and two lensed arcs seen with HST; it updates the
+      Frye et al. (2019) model.
+  - title: Frye et al. (2019)
+    refs: [2019ApJ...871...51F]
+    data: [HST]
+    software: LTM
+    availability: unknown
+
+notes: |-
+  A galaxy group at z = 0.837 lensing the PASSAGES source PJ1053+60 (z = 3.549) into a
+  near-complete Einstein ring about 11" across; Einstein radius about 6". The name is the
+  Planck name of the lensed source, as in the literature. The position is the centroid of the
+  lensed ring from [Wang et al. (2024)](ref:doi:10.1093/mnras/stad3827), a stand-in for the
+  lens centre.
