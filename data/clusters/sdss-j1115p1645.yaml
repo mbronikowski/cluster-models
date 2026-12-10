@@ -1,10 +1,11 @@
 # One file per cluster. Field reference: docs/data-format.md
 
 name: SDSS J1115+1645
-ra: "11:15:04"
-dec: "+16:45:38.40"
+designations:
+  - CSWA 105
+ra: "11:15:04.38"
+dec: "+16:45:38.0"
 z: 0.537
-scale: group
 programs: [sgas]
 
 models:
@@ -20,3 +21,12 @@ models:
     note: |-
       The cluster's lensing properties were previously studied by
       [Oguri et al. (2012)](ref:2012MNRAS.420.3213O).
+  - title: Stark et al. (2013)
+    refs: [2013MNRAS.436.1040S]
+    data: [ground]
+    software: other
+    availability: unknown
+    tags: [parametric]
+    note: |-
+      Singular isothermal ellipsoid fitted to SDSS gri imaging (method of Auger et al. 2011);
+      Einstein radius 4.6 arcsec.

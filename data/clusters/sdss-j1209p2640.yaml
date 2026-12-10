@@ -3,8 +3,9 @@
 name: SDSS J1209+2640
 designations:
   - eMACS J1209.4+2640
-ra: "12:09:24"
-dec: "+26:40:46.50"
+  - CSWA 8
+ra: "12:09:23.68"
+dec: "+26:40:46.4"
 z: 0.5606
 programs: [sgas]
 

@@ -350,6 +350,10 @@
   label: Hsu et al. (2013)
   title: The three-dimensional geometry and merger history of the massive galaxy cluster MACS J0358.8-2955
   doi: 10.1093/mnras/sts379
+2013MNRAS.436.1040S:
+  label: Stark et al. (2013)
+  title: 'The CASSOWARY spectroscopy survey: a new sample of gravitationally lensed galaxies in SDSS'
+  doi: 10.1093/mnras/stt1624
 2014A&A...562A..43S:
   label: Sifon et al. (2014)
   title: Strong lensing analysis of PLCK G004.5-19.5, a Planck-discovered cluster hosting a radio relic at z = 0.52
@@ -405,6 +409,10 @@
   label: Verdugo et al. (2014)
   title: Characterizing SL2S galaxy groups using the Einstein radius
   doi: 10.1051/0004-6361/201423696
+2014MNRAS.441.3238K:
+  label: Kostrzewa-Rutkowska et al. (2014)
+  title: The evolution of late-type galaxies from CASSOWARY lensing systems
+  doi: 10.1093/mnras/stu783
 2015ATel.8402....1K:
   label: ATel 8402
   title: Detection of a SN near the center of the galaxy cluster field MACS1149 consistent with predictions of a new image of Supernova Refsdal

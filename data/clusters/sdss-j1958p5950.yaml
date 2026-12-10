@@ -19,6 +19,15 @@ models:
       Single dPIE group halo plus member galaxies, built on Keck/NIRC2 adaptive-optics
       imaging. [Sharma et al. (2021)](ref:2021MNRAS.505L...1S) use it for a pixelated source
       reconstruction.
+  - title: Stark et al. (2013)
+    refs: [2013MNRAS.436.1040S]
+    data: [ground]
+    software: other
+    availability: unknown
+    tags: [parametric]
+    note: |-
+      Singular isothermal ellipsoid fitted to SDSS gri imaging (method of Auger et al. 2011);
+      Einstein radius 6.2 arcsec.
 
 notes: |-
   Position: the brightest group galaxy. The redshift is the spectroscopic one used in the

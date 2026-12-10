@@ -3,6 +3,7 @@
 name: SDSS J2222+2745
 designations:
   - WHL J222208.6+274536
+  - CSWA 159
 ra: "22:22:08.58"
 dec: "+27:45:35.63"
 z: 0.489
@@ -39,3 +40,9 @@ models:
     note: |-
       Parametric models from the discovery paper, constrained by the quasar images and a
       giant arc at z = 2.30.
+  - title: Leethochawalit et al. (2016)
+    refs: [2016ApJ...820...84L]
+    data: [ground, Keck]
+    software: LTM
+    availability: unknown
+    note: Used to map Keck/OSIRIS spectroscopy of the lensed galaxy to the source plane.

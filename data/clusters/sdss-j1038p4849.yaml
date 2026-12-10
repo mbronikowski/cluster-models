@@ -25,7 +25,9 @@ models:
     data: [ground]
     software: PixeLens
     availability: unknown
-    note: Discovery paper; free-form model of the two central ellipticals from ground-based imaging.
+    note: |-
+      Discovery paper; free-form model of the two central ellipticals from ground-based
+      imaging.
 
 notes: |-
   Group scale: [Irwin et al. (2015)](ref:2015ApJ...806..268I) describe the system as a fossil

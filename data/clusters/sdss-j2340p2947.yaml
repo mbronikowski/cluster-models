@@ -14,3 +14,12 @@ models:
     data: [HST, Gemini, Keck, ground]
     software: Lenstool
     availability: unknown
+  - title: Kostrzewa-Rutkowska et al. (2014)
+    refs: [2014MNRAS.441.3238K]
+    data: [ground]
+    software: other
+    availability: unknown
+    tags: [parametric]
+    note: |-
+      Singular isothermal ellipsoid plus external shear for the main galaxy, fitted to SDSS
+      griz imaging (method of Auger et al. 2011).
