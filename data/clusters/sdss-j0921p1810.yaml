@@ -1,0 +1,41 @@
+# One file per cluster. Field reference: docs/data-format.md
+
+name: SDSS J0921+1810
+aka: [CSWA 31]
+designations:
+  - ACT-CL J0921.4+1810
+ra: "09:21:25.74"
+dec: "+18:10:17.4"
+z: 0.683
+scale: group
+
+models:
+  - title: Wang et al. (2024b)
+    refs: [2024A&A...690A...1W]
+    data: [HST, MUSE]
+    software: GLEE
+    availability: unknown
+    tags: [multiple-models]
+    note: |-
+      Multi-plane models adding a spiral galaxy at z = 1.49 behind the group as a second
+      lens plane.
+  - title: Wang et al. (2022)
+    refs: [2022A&A...668A.162W]
+    data: [HST, MUSE]
+    software: GLEE
+    availability: unknown
+    tags: [kinematics, multiple-models]
+    note: |-
+      Group-scale halo, brightest group galaxy and members, constrained by five
+      multiple-image systems and the spatially resolved stellar kinematics of the brightest
+      group galaxy.
+  - title: Leethochawalit et al. (2016)
+    refs: [2016ApJ...820...84L]
+    data: [Gemini, Keck]
+    software: LTM
+    availability: unknown
+    note: Used to map Keck/OSIRIS spectroscopy of the lensed galaxy to the source plane.
+
+notes: |-
+  Position: the brightest group galaxy. [Wang et al. (2022)](ref:2022A&A...668A.162W)
+  describe the system as a fossil group.

@@ -1,0 +1,20 @@
+# One file per cluster. Field reference: docs/data-format.md
+
+name: COOL J0145+1018
+designations:
+  - WHL J014506.3+101837
+  - RM J014506.3+101836.8
+ra: "01:45:06.34"
+dec: "+10:18:36.8"
+z: 0.463
+
+models:
+  - title: Zhang et al. (2023)
+    refs: [2023ApJ...950...58Z]
+    data: [ground]
+    software: Lenstool
+    availability: unknown
+    note: Ground-based model; three-image arc of a z = 3.31 galaxy.
+
+notes: |-
+  Position: the BCG, from [Zhang et al. (2023)](ref:2023ApJ...950...58Z).

@@ -35,6 +35,10 @@ software:
   AstroLensPy: Parametric lens modelling (Python version of the Zitrin et al. analytic method)
   Zitrin-analytic: Parametric lens modelling (Zitrin et al. 2015 analytic method, MATLAB)
   SWUnited: Combined strong- and weak-lensing grid reconstruction (Bradac et al.)
+  PixeLens: Free-form pixelated lens modelling (Saha & Williams)
+  PyAutoLens: Lens modelling package with pixelized source reconstruction
+  GIGA-Lens: GPU-accelerated Bayesian lens modelling
+  lensmodel: Parametric lens modelling (gravlens/lensmodel, Keeton)
   other: Other or custom code (say which in the note)
 
 # Modelling method implied by each code. The page shows it next to the software, so
@@ -51,6 +55,10 @@ software_method:
   AstroLensPy: parametric
   Zitrin-analytic: parametric
   SWUnited: free-form
+  PixeLens: free-form
+  PyAutoLens: parametric
+  GIGA-Lens: parametric
+  lensmodel: parametric
 
 # Method tags (only where software_method gives no method):
 #   free-form, parametric, hybrid, light-traces-mass
@@ -66,6 +74,11 @@ tags:
   preliminary: Preliminary, tentative or poorly constrained model.
   method-test: The cluster is a test case for a new method.
   multiple-models: Several alternative models are presented.
+
+# Lens scale of a cluster entry. Leave `scale` out for clusters; set it only for
+# galaxy groups (see docs/data-format.md for the rule).
+scale:
+  group: Galaxy group; multiple images produced by a group-scale halo.
 
 transient_class:
   supernova: Supernova

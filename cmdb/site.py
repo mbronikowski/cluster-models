@@ -261,6 +261,7 @@ class Site:
                 "designations": c.get("designations", []), "all_names": names,
                 "desig_groups": desig_groups, "catalogue_ids": catalogue_ids,
                 "ra": c["ra"], "dec": c["dec"], "ra_deg": ra, "dec_deg": dec, "z": c["z"],
+                "scale": c.get("scale", "cluster"),
                 "programs": [self.programs[p] for p in c.get("programs", [])],
                 "program_ids": c.get("programs", []),
                 "image": c.get("image"), "links": c.get("links", []), "models": models,
@@ -349,7 +350,7 @@ class Site:
                 "ra": round(c["ra_deg"], 6), "dec": round(c["dec_deg"], 6),
                 "rs": c["ra"], "ds": c["dec"], "z": c["z"], "k": c["search_keys"],
                 "m": c["n_models"], "pub": c["has_public"], "jw": c["has_jwst"],
-                "p": c["program_ids"], "cat": c["catalogue_ids"],
+                "p": c["program_ids"], "cat": c["catalogue_ids"], "g": c["scale"] == "group",
                 "t": [t["class"] for t in c["transients"]],
             })
         return rows
@@ -406,14 +407,14 @@ class Site:
             shutil.copyfile(ROOT / c["file"], self.out / d / "clusters" / f"{c['slug']}.yaml")
         # flat cluster table
         cols = ["name", "common_names", "aka", "designations", "ra", "dec", "ra_deg", "dec_deg", "z",
-                "n_models", "has_public_model", "has_jwst_model", "programs", "lensed_sources", "url"]
+                "scale", "n_models", "has_public_model", "has_jwst_model", "programs", "lensed_sources", "url"]
         buf = io.StringIO()
         w = csv.writer(buf, lineterminator="\n")
         w.writerow(cols)
         for c in self.clusters:
             w.writerow([c["name"], "; ".join(c["common_names"]), "; ".join(c["aka"]),
                         "; ".join(c["designations"]), c["ra"], c["dec"], f"{c['ra_deg']:.6f}",
-                        f"{c['dec_deg']:.6f}", c["z"], c["n_models"], int(c["has_public"]),
+                        f"{c['dec_deg']:.6f}", c["z"], c["scale"], c["n_models"], int(c["has_public"]),
                         int(c["has_jwst"]), "; ".join(c["program_ids"]),
                         "; ".join(t["name"] for t in c["transients"]),
                         f"{self.cfg['url']}clusters/{c['slug']}.html"])
@@ -425,6 +426,7 @@ class Site:
             "# - {name: ra, unit: deg, datatype: float64, description: J2000 right ascension}",
             "# - {name: dec, unit: deg, datatype: float64, description: J2000 declination}",
             "# - {name: z, datatype: float64, description: cluster redshift}",
+            "# - {name: scale, datatype: string, description: cluster or group}",
             "# - {name: n_models, datatype: int64}",
             "# - {name: has_public_model, datatype: bool}",
             "# - {name: has_jwst_model, datatype: bool}",
@@ -432,13 +434,13 @@ class Site:
             "# - {name: slug, datatype: string}",
             "# meta: {source: '" + self.cfg["url"] + "', licence: CC-BY-4.0}",
             "# schema: astropy-2.0",
-            "name ra dec z n_models has_public_model has_jwst_model programs slug",
+            "name ra dec z scale n_models has_public_model has_jwst_model programs slug",
         ]
         lines = list(header)
         for c in self.clusters:
             progs = ";".join(c["program_ids"])
             lines.append(" ".join([json.dumps(c["name"]), f"{c['ra_deg']:.6f}", f"{c['dec_deg']:.6f}",
-                                   repr(c["z"]), str(c["n_models"]), str(c["has_public"]),
+                                   repr(c["z"]), c["scale"], str(c["n_models"]), str(c["has_public"]),
                                    str(c["has_jwst"]), json.dumps(progs), c["slug"]]))
         self.write(d + "clusters.ecsv", "\n".join(lines) + "\n")
         # one row per model

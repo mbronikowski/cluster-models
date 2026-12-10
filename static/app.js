@@ -13,7 +13,7 @@
   const tip = $("sky-tip");
   const fields = {
     q: $("q"), r: $("r"), zmin: $("zmin"), zmax: $("zmax"),
-    program: $("program"), cat: $("cat"), pub: $("pub"), jw: $("jw"), tr: $("tr"),
+    program: $("program"), cat: $("cat"), pub: $("pub"), jw: $("jw"), tr: $("tr"), grp: $("grp"),
   };
   const collator = new Intl.Collator("en", { numeric: true, sensitivity: "base" });
   const SVGNS = "http://www.w3.org/2000/svg";
@@ -147,6 +147,7 @@
       if (fields.pub.checked && !d.pub) continue;
       if (fields.jw.checked && !d.jw) continue;
       if (fields.tr.checked && !d.t.length) continue;
+      if (!fields.grp.checked && d.g) continue;
       out.push({ d, sep, rank });
     }
     if (sort.auto) {
@@ -199,7 +200,7 @@
   function saveState() {
     const p = new URLSearchParams();
     for (const [k, el] of Object.entries(fields)) {
-      if (el.type === "checkbox") { if (el.checked) p.set(k, "1"); }
+      if (el.type === "checkbox") { if (el.checked !== el.defaultChecked) p.set(k, el.checked ? "1" : "0"); }
       else if (el.value.trim() !== "" && !(k === "r" && el.value === "10")) p.set(k, el.value.trim());
     }
     if (!sort.auto) p.set("sort", (sort.dir < 0 ? "-" : "") + sort.key);
@@ -272,7 +273,7 @@
   /* CSV of the rows currently shown */
   $("csv").addEventListener("click", () => {
     const cone = shown.some((x) => x.sep !== null);
-    const head = ["name", "common_names", "aka", "ra", "dec", "ra_deg", "dec_deg", "z", "n_models",
+    const head = ["name", "common_names", "aka", "ra", "dec", "ra_deg", "dec_deg", "z", "scale", "n_models",
       "has_public_model", "has_jwst_model", "programs", "lensed_transients", "url"];
     if (cone) head.splice(1, 0, "sep_arcmin");
     const esc = (v) => { const s = String(v ?? ""); return /[",\n]/.test(s) ? `"${s.replace(/"/g, '""')}"` : s; };
@@ -280,7 +281,7 @@
     const lines = [head.join(",")];
     for (const x of shown) {
       const d = x.d;
-      const row = [d.n, d.cn.join("; "), d.aka.join("; "), d.rs, d.ds, d.ra, d.dec, d.z, d.m,
+      const row = [d.n, d.cn.join("; "), d.aka.join("; "), d.rs, d.ds, d.ra, d.dec, d.z, d.g ? "group" : "cluster", d.m,
         d.pub ? 1 : 0, d.jw ? 1 : 0, d.p.join("; "), d.t.join("; "), `${base}${d.s}.html`];
       if (cone) row.splice(1, 0, x.sep.toFixed(2));
       lines.push(row.map(esc).join(","));
@@ -296,8 +297,8 @@
 
   loadState();
   const filters = $("filters");
-  const anyFilter = ["zmin", "zmax", "program", "cat", "pub", "jw", "tr"].some((k) =>
-    fields[k].type === "checkbox" ? fields[k].checked : fields[k].value !== "");
+  const anyFilter = ["zmin", "zmax", "program", "cat", "pub", "jw", "tr", "grp"].some((k) =>
+    fields[k].type === "checkbox" ? fields[k].checked !== fields[k].defaultChecked : fields[k].value !== "");
   if (anyFilter || window.matchMedia("(min-width: 720px)").matches) filters.open = true;
   apply();
 })();

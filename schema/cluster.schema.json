@@ -13,6 +13,7 @@
     "ra": {"type": "string", "pattern": "^\\d{2}:\\d{2}:\\d{2}(\\.\\d+)?$", "description": "J2000 right ascension, \"hh:mm:ss.s\" (quoted)."},
     "dec": {"type": "string", "pattern": "^[+-]\\d{2}:\\d{2}:\\d{2}(\\.\\d+)?$", "description": "J2000 declination, \"+dd:mm:ss.s\" (quoted, explicit sign)."},
     "z": {"type": "number", "exclusiveMinimum": 0, "maximum": 10},
+    "scale": {"type": "string", "description": "Lens scale; only 'group' is used (galaxy-group lenses). Absent means a cluster."},
     "programs": {"type": "array", "uniqueItems": true, "items": {"$ref": "#/$defs/id"}},
     "image": {
       "type": "object", "additionalProperties": false, "required": ["url", "credit"],

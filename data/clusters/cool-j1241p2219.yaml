@@ -14,6 +14,14 @@ models:
     note: |-
       HST-based model of the cluster lensing COOL J1241+2219, the brightest known lensed
       galaxy at z = 5.
+  - title: Khullar et al. (2021)
+    refs: [2021ApJ...906..107K]
+    data: [ground]
+    software: Lenstool
+    availability: unknown
+    status: superseded
+    superseded_by: Khullar et al. (2024)
+    note: Ground-based discovery model with one group-scale and one galaxy-scale dPIE halo.
 
 notes: |-
   Position: the BCG, as given by [Khullar et al. (2024)](ref:2024ApJ...963...44K).

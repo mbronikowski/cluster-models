@@ -1,0 +1,22 @@
+# One file per cluster. Field reference: docs/data-format.md
+
+name: SL2S J14300+5546
+ra: "14:30:00.66"
+dec: "+55:46:47.9"
+z: 0.435
+scale: group
+
+models:
+  - title: Limousin et al. (2009)
+    refs: [2009A&A...502..445L]
+    data: [HST, Gemini, ground]
+    software: Lenstool
+    availability: unknown
+    note: |-
+      Single isothermal ellipsoid for the group mass, fitted to the arc in CFHTLS and HST
+      snapshot imaging.
+
+notes: |-
+  Position: the main group galaxy, from [Limousin et al. (2009)](ref:2009A&A...502..445L).
+  The redshift is the one used for the model; SDSS spectra of two central galaxies give z =
+  0.50.

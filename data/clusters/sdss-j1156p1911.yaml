@@ -4,6 +4,7 @@ name: SDSS J1156+1911
 ra: "11:56:06"
 dec: "+19:11:12.68"
 z: 0.54547
+scale: group
 programs: [sgas]
 
 models:

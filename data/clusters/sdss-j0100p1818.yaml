@@ -1,0 +1,32 @@
+# One file per cluster. Field reference: docs/data-format.md
+
+name: SDSS J0100+1818
+designations:
+  - WHL J010049.2+181828
+ra: "01:00:49.18"
+dec: "+18:18:27.8"
+z: 0.581
+scale: group
+
+models:
+  - title: Bolamperti et al. (2024)
+    refs: [2024A&A...692A.239B]
+    data: [HST, MUSE, ground]
+    software: GLEE
+    availability: unknown
+    tags: [multiple-models]
+    note: |-
+      Group halo (PIEMD or SPEMD) plus member galaxies; five sources at three redshifts,
+      used to constrain cosmological parameters.
+  - title: Bolamperti et al. (2023)
+    refs: [2023A&A...671A..60B]
+    data: [HST, ground]
+    software: GLEE
+    availability: unknown
+    tags: [multiple-models]
+    note: |-
+      One mass component for the ultra-massive central galaxy (PIEMD or SPEMD); no separate
+      group halo.
+
+notes: |-
+  Position: the central galaxy, from [Bolamperti et al. (2023)](ref:2023A&A...671A..60B).

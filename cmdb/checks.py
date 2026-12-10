@@ -51,7 +51,7 @@ STRICT_KEYS = {
     "superseded_by", "data", "software", "availability", "status", "tags", "url",
     "ignore_position_check", "cluster", "aliases", "class", "id", "short", "kind",
     "facilities", "proposal", "archive", "overview", "facility", "instrument", "mode",
-    "filters", "doi",
+    "filters", "doi", "scale",
 }
 
 
@@ -196,6 +196,9 @@ def validate(db: Database) -> Report:
         except ValueError as exc:
             report.error(f, str(exc))
             continue
+
+        if "scale" in c and c["scale"] not in _vocab(db, "scale"):
+            report.error(f, f"scale {c['scale']!r} not in data/vocabulary.yaml")
 
         # designations: catalogue, position, collisions
         all_names = [name] + list(c.get("aka", [])) + list(c.get("designations", []))

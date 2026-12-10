@@ -226,6 +226,7 @@ figcaption { font-size: 0.8125rem; color: var(--muted); margin-top: 8px; }
 .badge-program:hover { text-decoration: underline; }
 .tag { border: 1px solid var(--grid); color: var(--ink-2); }
 .tag-jwst { border-color: transparent; background: var(--gold-soft); color: var(--gold-text); }
+.tag-group { border-style: dotted; color: var(--muted); }
 .tag-supernova, .tag-agn, .tag-star, .tag-other { border-color: transparent; background: var(--arc-soft); color: var(--arc); }
 .tag-single { border: 1px dashed var(--mag); background: var(--mag-soft); color: var(--mag); }
 .tag-legend { margin: 8px 0 0; font-size: 0.875rem; color: var(--muted); }

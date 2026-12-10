@@ -1,0 +1,19 @@
+# One file per cluster. Field reference: docs/data-format.md
+
+name: COOL J0104-0757
+ra: "01:04:52.85"
+dec: "-07:57:07.4"
+z: 0.858
+
+models:
+  - title: Zhang et al. (2023)
+    refs: [2023ApJ...950...58Z]
+    data: [ground]
+    software: Lenstool
+    availability: unknown
+    note: |-
+      Ground-based model with a cluster-scale halo at z = 0.858 and a galaxy-scale halo at z
+      = 1.004 placed in the same lens plane.
+
+notes: |-
+  Position: from [Zhang et al. (2023)](ref:2023ApJ...950...58Z).

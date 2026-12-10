@@ -1,0 +1,21 @@
+# One file per cluster. Field reference: docs/data-format.md
+
+name: SL2S J08591-0345
+ra: "08:59:14.46"
+dec: "-03:45:14.5"
+z: 0.642
+scale: group
+
+models:
+  - title: Verdugo et al. (2014)
+    refs: [2014A&A...571A..65V]
+    data: [HST, ground]
+    software: Lenstool
+    availability: unknown
+    note: |-
+      Single isothermal ellipsoid for a compact group of five galaxies; the oval arc system
+      is fitted only roughly.
+
+notes: |-
+  Position: the main group galaxy, from [Limousin et al. (2009)](ref:2009A&A...502..445L),
+  who list the group without a model.

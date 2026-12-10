@@ -1,0 +1,30 @@
+# One file per cluster. Field reference: docs/data-format.md
+
+name: SL2S J08544-0121
+common_names: [Bullet Group]
+ra: "08:54:46.55"
+dec: "-01:21:37.3"
+z: 0.351
+scale: group
+
+models:
+  - title: Limousin et al. (2010b)
+    refs: [2010A&A...524A..95L]
+    data: [HST, Keck, ground]
+    software: Lenstool
+    availability: unknown
+    note: |-
+      Bimodal group: two galaxy-scale haloes plus a group-scale halo, constrained by the
+      radial and tangential images.
+  - title: Limousin et al. (2009)
+    refs: [2009A&A...502..445L]
+    data: [HST, ground]
+    software: Lenstool
+    availability: unknown
+    note: |-
+      Single isothermal ellipsoid for the group mass, fitted to the arc in CFHTLS and HST
+      snapshot imaging.
+
+notes: |-
+  Position: the main group galaxy, from [Limousin et al. (2009)](ref:2009A&A...502..445L).
+  The group is bimodal.

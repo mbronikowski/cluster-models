@@ -51,6 +51,7 @@ designations:                       # further catalogue designations, one per li
 ra: "21:40:15.10"                   # required, J2000, quoted, hh:mm:ss.s
 dec: "-23:39:40.00"                 # required, J2000, quoted, explicit sign
 z: 0.313                            # required
+scale: group                        # only for galaxy groups; leave out for clusters
 programs: [clash, venus]            # ids from data/programs.yaml
 
 image:                              # optional
@@ -68,6 +69,23 @@ notes: |-                           # optional Markdown
 
 ignore_position_check: [SDSS J1226+2149]   # rarely needed, explain in notes
 ```
+
+**Groups.** The catalogue includes galaxy groups when the multiple images are
+produced by the group as a whole: the critical curve encloses or straddles several
+members, or a ring around the brightest group galaxy needs a group-scale halo, and
+at least one published model has a group or cluster halo. Lenses where a single
+galaxy does the lensing and the group only adds convergence or shear are left
+out. Mark a group with `scale: group`; the index can hide groups ("Show groups").
+Decide the scale in this order:
+
+1. What the papers call the lens in so many words ("a group of galaxies",
+   "group-scale lens", "a small group rather than a rich cluster"). Labels that
+   apply to a whole sample ("37 galaxy clusters") or names of model components
+   ("cluster-scale halo") do not count.
+2. If no paper says, the Einstein radius for a source at z = 2: below about 8″
+   it is a group. The SL2S, CASSOWARY and other systems described as groups
+   have Einstein radii of 2–8″. Use published values, or the critical area of a
+   public model; if the estimates disagree across 8″, leave the entry a cluster.
 
 Nicknames that are not catalogue designations go in `common_names`, e.g.
 `common_names: [Bullet Cluster]` in `1e-0657m56.yaml`. They are searchable and

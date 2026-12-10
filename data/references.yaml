@@ -190,6 +190,14 @@
   label: Donnarumma et al. (2009)
   title: X-ray and strong lensing mass estimate of MS2137.3-2353
   doi: 10.1111/j.1365-2966.2009.15165.x
+2009A&A...502..445L:
+  label: Limousin et al. (2009)
+  title: 'A new window of exploration in the mass spectrum: strong lensing by galaxy groups in the SL2S'
+  doi: 10.1051/0004-6361/200811473
+2009MNRAS.392..104B:
+  label: Belokurov et al. (2009)
+  title: Two new large-separation gravitational lenses from SDSS
+  doi: 10.1111/j.1365-2966.2008.14075.x
 2010ApJ...715L.160C:
   label: Carrasco et al. (2010)
   title: Strong gravitational lensing by the super-massive cD galaxy in Abell 3827
@@ -207,7 +215,7 @@
   title: 'LoCuSS: first results from strong-lensing analysis of 20 massive galaxy clusters at z = 0.2'
   doi: 10.1111/j.1365-2966.2009.16274.x
 2010MNRAS.405..777L:
-  label: Limousin et al. (2010)
+  label: Limousin et al. (2010a)
   title: 'MACS J1423.8+2404: gravitational lensing by a massive, relaxed cluster of galaxies at z = 0.54'
   doi: 10.1111/j.1365-2966.2010.16518.x
 2010MNRAS.408.1916Z:
@@ -222,6 +230,10 @@
   label: Jullo et al. (2010)
   title: Cosmological Constraints from Strong Gravitational Lensing in Clusters of Galaxies
   doi: 10.1126/science.1185759
+2010A&A...524A..95L:
+  label: Limousin et al. (2010b)
+  title: Strong lensing as a probe of the mass distribution beyond the Einstein radius. Mass & light in SL2S J08544-0121, a galaxy group at z = 0.35
+  doi: 10.1051/0004-6361/200912747
 2011A&A...528A..73D:
   label: Donnarumma et al. (2011)
   title: Abell 611. II. X-ray and strong lensing analyses
@@ -262,6 +274,10 @@
   label: Merten et al. (2011)
   title: Creation of cosmic structure in the complex galaxy cluster merger Abell 2744
   doi: 10.1111/j.1365-2966.2011.19266.x
+2011A&A...527A.124V:
+  label: Verdugo et al. (2011)
+  title: 'Gravitational lensing and dynamics in SL2S J02140-0535: probing the mass out to large radius'
+  doi: 10.1051/0004-6361/201014965
 2012A&A...544A..71L:
   label: Limousin et al. (2012)
   title: Strong lensing by a node of the cosmic web. The core of MACS J0717.5+3745 at z = 0.55
@@ -385,6 +401,10 @@
   label: Richard et al. (2014)
   title: 'Mass and magnification maps for the Hubble Space Telescope Frontier Fields clusters: implications for high-redshift studies'
   doi: 10.1093/mnras/stu1395
+2014A&A...571A..65V:
+  label: Verdugo et al. (2014)
+  title: Characterizing SL2S galaxy groups using the Einstein radius
+  doi: 10.1051/0004-6361/201423696
 2015ATel.8402....1K:
   label: ATel 8402
   title: Detection of a SN near the center of the galaxy cluster field MACS1149 consistent with predictions of a new image of Supernova Refsdal
@@ -472,6 +492,10 @@
   label: Kelly et al. (2015)
   title: Multiple images of a highly magnified supernova formed by an early-type cluster galaxy lens
   doi: 10.1126/science.aaa3350
+2015ApJ...806..268I:
+  label: Irwin et al. (2015)
+  title: 'The Cheshire Cat gravitational lens: the formation of a massive fossil group'
+  doi: 10.1088/0004-637X/806/2/268
 2016A&A...585A..27K:
   label: Karman et al. (2016)
   title: Highly ionized region surrounding SN Refsdal revealed by MUSE
@@ -555,6 +579,14 @@
   label: Jauzac et al. (2016b)
   title: The extraordinary amount of substructure in the Hubble Frontier Fields cluster Abell 2744
   doi: 10.1093/mnras/stw2251
+2016A&A...595A..30V:
+  label: Verdugo et al. (2016)
+  title: 'Combining strong lensing and dynamics in galaxy clusters: integrating MAMPOSSt within LENSTOOL. I. Application on SL2S J02140-0535'
+  doi: 10.1051/0004-6361/201628629
+2016ApJ...820...84L:
+  label: Leethochawalit et al. (2016)
+  title: 'A Keck survey of gravitationally lensed star-forming galaxies: high spatial resolution studies of kinematics and metallicity gradients'
+  doi: 10.3847/0004-637X/820/2/84
 2017A&A...600A..90C:
   label: Caminha et al. (2017a)
   title: A refined mass distribution of the cluster MACS J0416.1-2403 from a new large set of spectroscopic multiply lensed sources
@@ -699,6 +731,10 @@
   label: Shu et al. (2018)
   title: 'SDSS J0909+4449: A large-separation strongly lensed quasar at z ~ 2.8 with three images'
   doi: 10.1093/mnrasl/sly174
+2018MNRAS.481.1427S:
+  label: Sharma et al. (2018)
+  title: High-resolution spatial analysis of a z ~ 2 lensed galaxy using adaptive coadded source-plane reconstruction
+  doi: 10.1093/mnras/sty2352
 2019A&A...631A.130B:
   label: Bergamini et al. (2019)
   title: Enhanced cluster lensing models with measured galaxy kinematics
@@ -883,6 +919,14 @@
   label: Harrington et al. (2021)
   title: Turbulent Gas in Lensed Planck-selected Starbursts at z ~ 1-3.5
   doi: 10.3847/1538-4357/abcc01
+2021ApJ...906..107K:
+  label: Khullar et al. (2021)
+  title: COOL-LAMPS. I. An extraordinarily bright lensed galaxy at redshift 5.04
+  doi: 10.3847/1538-4357/abcb86
+2021MNRAS.505L...1S:
+  label: Sharma et al. (2021)
+  title: 'Resolving star-forming clumps in a z ~ 2 lensed galaxy: a pixelated Bayesian approach'
+  doi: 10.1093/mnrasl/slab040
 2022A&A...664A..90L:
   label: Limousin et al. (2022)
   title: 'Dark matter in galaxy clusters: Parametric strong-lensing approach'
@@ -951,6 +995,14 @@
 2022arXiv220705709S:
   label: Sharon et al. (2022b)
   title: HST-Based Lens Model of SDSS J1226+2152, in Preparation for JWST-ERS TEMPLATES
+2022A&A...668A.162W:
+  label: Wang et al. (2022)
+  title: Constraining the multi-scale dark-matter distribution in CASSOWARY 31 with strong gravitational lensing and stellar dynamics
+  doi: 10.1051/0004-6361/202243600
+2022ApJ...940...42S:
+  label: Sukay et al. (2022)
+  title: COOL-LAMPS. II. Characterizing the size and star formation history of a bright strongly lensed early-type galaxy at redshift 1.02
+  doi: 10.3847/1538-4357/ac9974
 2023A&A...670A..60B:
   label: Bergamini et al. (2023a)
   title: New high-precision strong lensing modeling of Abell 2744 Preparing for JWST observations
@@ -1057,6 +1109,14 @@
   label: Kelly et al. (2023b)
   title: Constraints on the Hubble constant from supernova Refsdal's reappearance
   doi: 10.1126/science.abh1322
+2023A&A...671A..60B:
+  label: Bolamperti et al. (2023)
+  title: Reconstructing the extended structure of multiple sources strongly lensed by the ultra-massive elliptical galaxy SDSS J0100+1818
+  doi: 10.1051/0004-6361/202244680
+2023ApJ...950...58Z:
+  label: Zhang et al. (2023)
+  title: COOL-LAMPS. IV. A sample of bright strongly lensed galaxies at 3 < z < 4
+  doi: 10.3847/1538-4357/acc9be
 2024A&A...681A.124D:
   label: Diego et al. (2024a)
   title: 'BUFFALO/Flashlights: Constraints on the abundance of lensed supergiant stars in the Spock galaxy at redshift 1'
@@ -1170,9 +1230,17 @@
   title: 'Birds of a Feather: Resolving Stellar Mass Assembly with JWST/NIRCam in a Pair of Kindred z ~ 2 Dusty Star-forming Galaxies Lensed by the PLCK G165.7+67.0 Cluster'
   doi: 10.3847/1538-4357/ad5d59
 doi:10.1093/mnras/stad3827:
-  label: Wang et al. (2024)
+  label: Wang et al. (2024a)
   title: X-ray detection of the most extreme star-forming galaxies at the cosmic noon via strong lensing
   doi: 10.1093/mnras/stad3827
+2024A&A...690A...1W:
+  label: Wang et al. (2024b)
+  title: 'Strong-lensing and kinematic analysis of CASSOWARY 31: can strong lensing constrain the masses of multi-plane lenses?'
+  doi: 10.1051/0004-6361/202449910
+2024A&A...692A.239B:
+  label: Bolamperti et al. (2024)
+  title: 'Cosmography from accurate mass modeling of the lens group SDSS J0100+1818: five sources at three different redshifts'
+  doi: 10.1051/0004-6361/202451209
 2025A&A...693A..33L:
   label: Limousin et al. (2025a)
   title: 'Mass and light in galaxy clusters: The case of Abell 370'
@@ -1265,6 +1333,18 @@ doi:10.1093/mnras/stad3827:
   label: Foo et al. (2025)
   title: 'PASSAGES: The Discovery of a Strongly Lensed Protocluster Core Candidate at Cosmic Noon'
   doi: 10.3847/1538-4357/adf4d5
+2025A&A...694A..35U:
+  label: Urcelay et al. (2025)
+  title: 'A compact group lens modeled with GIGA-Lens: enhanced inference for complex systems'
+  doi: 10.1051/0004-6361/202449261
+2025ApJ...991...53C:
+  label: Cox et al. (2025)
+  title: 'HerS-3: an exceptional Einstein cross reveals a massive dark matter halo'
+  doi: 10.3847/1538-4357/adf204
+doi:10.1088/1674-4527/add0a0:
+  label: Ding et al. (2025)
+  title: Pixel-level modelling of group-scale strong lens CASSOWARY 19
+  doi: 10.1088/1674-4527/add0a0
 2026A&A...705A.173M:
   label: Messa et al. (2026)
   title: 'JWST spectroscopic confirmation of the Cosmic Gems arc at z = 9.625: Insights into the small-scale structure of a post-burst system'
@@ -1399,3 +1479,6 @@ doi:10.33232/001c.127612:
   label: Kamieneski et al. (2026)
   title: Forecasting the Observable Rates of Gravitationally Lensed Supernovae for the PASSAGES Dusty Starbursts
   doi: 10.3847/1538-4357/ae459e
+arXiv:2605.13514:
+  label: Solhaug et al. (2026)
+  title: 'COOL-LAMPS IX: a rare duo of quasars each lensed by a single massive galaxy cluster'

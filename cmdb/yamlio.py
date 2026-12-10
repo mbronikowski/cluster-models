@@ -151,7 +151,7 @@ def emit_mapping_item(item: dict, indent: int, out: list[str], long_text_keys=()
 
 
 CLUSTER_KEYS = [
-    "name", "common_names", "aka", "designations", "ra", "dec", "z", "programs",
+    "name", "common_names", "aka", "designations", "ra", "dec", "z", "scale", "programs",
     "image", "links", "models", "observations", "notes", "ignore_position_check",
 ]
 MODEL_KEYS = [
