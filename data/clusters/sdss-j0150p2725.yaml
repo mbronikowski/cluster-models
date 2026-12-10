@@ -1,8 +1,8 @@
 # One file per cluster. Field reference: docs/data-format.md
 
 name: SDSS J0150+2725
-ra: "01:50:01"
-dec: "+27:25:36.20"
+ra: "01:50:00.85"
+dec: "+27:25:36.2"
 z: 0.30619
 programs: [sgas]
 

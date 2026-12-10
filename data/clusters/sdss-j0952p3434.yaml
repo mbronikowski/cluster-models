@@ -1,8 +1,10 @@
 # One file per cluster. Field reference: docs/data-format.md
 
 name: SDSS J0952+3434
-ra: "09:52:40"
-dec: "+34:34:47.09"
+designations:
+  - CSWA 40
+ra: "09:52:40.22"
+dec: "+34:34:46.1"
 z: 0.357
 programs: [sgas]
 

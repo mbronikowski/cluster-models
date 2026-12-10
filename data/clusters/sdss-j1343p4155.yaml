@@ -1,8 +1,10 @@
 # One file per cluster. Field reference: docs/data-format.md
 
 name: SDSS J1343+4155
-ra: "13:43:33"
-dec: "+41:55:04.08"
+designations:
+  - CSWA 28
+ra: "13:43:32.85"
+dec: "+41:55:03.3"
 z: 0.418
 programs: [sgas]
 
@@ -19,3 +21,9 @@ models:
     note: |-
       The cluster's lensing properties were previously studied by
       [Oguri et al. (2012)](ref:2012MNRAS.420.3213O).
+  - title: Leethochawalit et al. (2016)
+    refs: [2016ApJ...820...84L]
+    data: [HST, Keck]
+    software: LTM
+    availability: unknown
+    note: Used to map Keck/OSIRIS spectroscopy of the lensed galaxy to the source plane.

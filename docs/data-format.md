@@ -76,16 +76,26 @@ members, or a ring around the brightest group galaxy needs a group-scale halo, a
 at least one published model has a group or cluster halo. Lenses where a single
 galaxy does the lensing and the group only adds convergence or shear are left
 out. Mark a group with `scale: group`; the index can hide groups ("Show groups").
-Decide the scale in this order:
+There is no community-wide boundary between groups and clusters; the usual
+working definition is a halo mass M200 of about 10^14 M☉ (a velocity dispersion of
+roughly 450–500 km/s, or an X-ray temperature of about 2 keV). Decide the scale in
+this order, and stop at the first step that gives an answer:
 
 1. What the papers call the lens in so many words ("a group of galaxies",
    "group-scale lens", "a small group rather than a rich cluster"). Labels that
    apply to a whole sample ("37 galaxy clusters") or names of model components
    ("cluster-scale halo") do not count.
-2. If no paper says, the Einstein radius for a source at z = 2: below about 8″
-   it is a group. The SL2S, CASSOWARY and other systems described as groups
-   have Einstein radii of 2–8″. Use published values, or the critical area of a
-   public model; if the estimates disagree across 8″, leave the entry a cluster.
+2. A measured mass: a member velocity dispersion from at least ~10 galaxies, an
+   X-ray temperature, or a weak-lensing mass. Below M200 ≈ 10^14 M☉ (σ ≲ 450–500
+   km/s, T ≲ 2 keV) it is a group.
+3. The Einstein mass M(<θE) for a source at z = 2: below 10^13 M☉ it is a group
+   (the galaxy/group/cluster split of Gottemoller et al. 2026). The matching
+   Einstein radius depends on the lens redshift: about 10″ at z = 0.2, 7″ at 0.4,
+   6″ at 0.6. Use published Einstein radii or the critical area of a public model.
+
+If the estimates within a step disagree across the boundary, leave the entry a
+cluster. Systems that were reviewed and left out are listed in
+[`docs/not-included.md`](not-included.md).
 
 Nicknames that are not catalogue designations go in `common_names`, e.g.
 `common_names: [Bullet Cluster]` in `1e-0657m56.yaml`. They are searchable and
